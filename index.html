@@ -106,7 +106,7 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 @media(max-width:760px){.about .wrap{grid-template-columns:1fr}.pic{max-width:380px;width:100%}}
 </style>
 <section class="band about" id="about"><div class="wrap">
-  <div class="pic"><img src="media/portrait-close.webp" alt="رأفت حسين على مسرح حفل مبادرة وطن" loading="lazy" decoding="async" draggable="false" style="object-position:50% 40%"></div>
+  <div class="pic"><img src="media/portrait-studio.webp" alt="رأفت حسين" loading="lazy" decoding="async" draggable="false" style="object-position:50% 30%"></div>
   <div>
     <h2>من أنا</h2>
     <p class="lead">أنا رأفت حسين، مدير فعاليات ومخرج ومصوّر من بغداد. بديت مصوّر سنة 2014، ومن 2016 أدير الفعاليات وأشتغل على الإعلانات والتغطيات الإعلامية بكل العراق، وأمسك المشروع كامل: أكتب الفكرة، أبني الأجندة والميزانية، أدير الموردين وفرق الإنتاج والتصوير، وأكون على الأرض يوم الحدث.</p>
@@ -288,14 +288,21 @@ const works=[
 {t:'i',src:'media/setup-cabling.webp',sm:'media/setup-cabling-sm.webp',cat:'خلف الكواليس',title:'التمديدات والإضاءة',brand:P},
 {t:'i',src:'media/watan-agenda.webp',sm:'media/watan-agenda-sm.webp',cat:'خلف الكواليس',title:'تصميم أجندة الحفل — وجه وظهر',brand:P},
 {t:'i',src:'media/watan-banner.webp',sm:'media/watan-banner-sm.webp',cat:'خلف الكواليس',title:'لوحات المحتوى',brand:P},
-{t:'i',src:'media/watan-brochure.webp',sm:'media/watan-brochure-sm.webp',cat:'خلف الكواليس',title:'المطبوعات التعريفية',brand:P}];
+{t:'i',src:'media/watan-brochure.webp',sm:'media/watan-brochure-sm.webp',cat:'خلف الكواليس',title:'المطبوعات التعريفية',brand:P},
+{d:'directing',t:'i',src:'media/bts-set-wide.webp',sm:'media/bts-set-wide-sm.webp',cat:'كواليس التصوير',title:'تجهيز الإضاءة والكادر',brand:'alwatani'},
+{d:'directing',t:'i',src:'media/bts-monitor.webp',sm:'media/bts-monitor-sm.webp',cat:'كواليس التصوير',title:'الكادر على شاشة الكاميرا — F1.4',brand:'alwatani'},
+{d:'directing',t:'i',src:'media/bts-talent.webp',sm:'media/bts-talent-sm.webp',cat:'كواليس التصوير',title:'توجيه المقدّمة قبل التصوير',brand:'alwatani'},
+{d:'directing',t:'i',src:'media/bts-set-design.webp',sm:'media/bts-set-design-sm.webp',cat:'كواليس التصوير',title:'تصميم ديكور المكتب والهوية',brand:'alwatani'},
+{d:'photo',t:'i',src:'media/photo-royal-tulip.webp',sm:'media/photo-royal-tulip-sm.webp',cat:'معماري',title:'Royal Tulip — بغداد',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-babylon.webp',sm:'media/photo-babylon-sm.webp',cat:'معماري',title:'فندق بابل — بغداد',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-sunset.webp',sm:'media/photo-sunset-sm.webp',cat:'مناظر',title:'غروب بغداد',brand:'تصوير رأفت حسين'}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const cats=['الحدث','فيديو','خلف الكواليس'];
+const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['كواليس التصوير'],photo:['معماري','مناظر']};let dcur='events',cats=CATS.events;
 let cur='الحدث',shown=[],idx=0,lim=9;
 const flt=document.getElementById('flt'),gal=document.getElementById('gal');
 const media=(w,big)=>w.t==='v'?(big?`<video src="${esc(w.src)}" poster="${esc(w.poster)}" controls autoplay playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture></video>`:`<img src="${esc(w.poster)}" alt="${esc(w.title)}" loading="lazy" decoding="async" draggable="false"><span class="play"></span>`):`<img src="${esc(big?w.src:w.sm)}" alt="${esc(w.title)}" ${big?'':'loading="lazy" decoding="async"'} draggable="false">`;
 const renderF=()=>{flt.innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('')};
-const renderG=()=>{shown=works.filter(w=>w.cat===cur);const more=document.getElementById('more');more.hidden=shown.length<=lim;more.textContent='عرض كل الصور ('+shown.length+')';
+const renderG=()=>{shown=works.filter(w=>(w.d||'events')===dcur&&w.cat===cur);const more=document.getElementById('more');more.hidden=shown.length<=lim;more.textContent='عرض كل الصور ('+shown.length+')';
 gal.innerHTML=shown.slice(0,lim).map((w,i)=>`<button class="it" data-i="${i}" aria-label="${esc(w.title)}">${media(w)}<div class="cap"><span>${esc(w.cat)} · ${esc(w.brand)}</span><b>${esc(w.title)}</b></div></button>`).join('')};
 flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;lim=9;renderF();renderG()});
 document.getElementById('more').onclick=()=>{lim=999;renderG()};
@@ -311,13 +318,12 @@ document.getElementById('lbp').onclick=()=>show(idx-1);
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx+1);if(e.key==='ArrowRight')show(idx-1)});
 const D=[['events','إدارة الفعاليات','تخطيط · تنفيذ · إدارة على الأرض'],['directing','الإخراج','إعلانات · أفلام قصيرة · ريلز'],['photo','التصوير','فوتوغرافي · سينمائي · تغطيات']];
-let dcur='events';const disc=document.getElementById('disc'),body=document.getElementById('discBody'),empty=document.getElementById('empty');
+const disc=document.getElementById('disc'),body=document.getElementById('discBody'),empty=document.getElementById('empty');
 const renderD=()=>{disc.innerHTML=D.map(d=>`<button role="tab" aria-selected="${d[0]===dcur}" data-d="${d[0]}"><b>${d[1]}</b><span>${d[2]}</span></button>`).join('');
-const ev=dcur==='events';body.hidden=!ev;empty.hidden=ev;document.querySelector('.proj').hidden=!ev;
-if(!ev){const d=D.find(x=>x[0]===dcur);empty.innerHTML=`<b>${d[1]}</b>أعمال ${d[1]} تنضاف هنا قريباً.`}};
+const ev=dcur==='events';body.hidden=false;empty.hidden=true;document.querySelector('.proj').hidden=!ev;cats=CATS[dcur];if(!cats.includes(cur)){cur=cats[0];lim=9}renderF();renderG()};
 disc.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dcur=b.dataset.d;renderD()});
-document.getElementById('playMain').onclick=()=>{cur='فيديو';lim=9;dcur='events';renderD();renderF();renderG();open(0)};
-renderD();renderF();renderG();
+document.getElementById('playMain').onclick=()=>{cur='فيديو';lim=9;dcur='events';renderD();open(0)};
+renderD();
 
 /* حماية الصور: منع القائمة والسحب والحفظ */
 document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.it,.lb,.pic,.stage'))e.preventDefault()});
