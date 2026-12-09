@@ -294,11 +294,20 @@ const works=[
 {d:'directing',t:'i',src:'media/bts-talent.webp',sm:'media/bts-talent-sm.webp',cat:'كواليس التصوير',title:'توجيه المقدّمة قبل التصوير',brand:'alwatani'},
 {d:'directing',t:'i',src:'media/bts-set-design.webp',sm:'media/bts-set-design-sm.webp',cat:'كواليس التصوير',title:'تصميم ديكور المكتب والهوية',brand:'alwatani'},
 {d:'photo',t:'i',src:'media/photo-royal-tulip.webp',sm:'media/photo-royal-tulip-sm.webp',cat:'معماري',title:'Royal Tulip — بغداد',brand:'تصوير رأفت حسين'},
-{d:'photo',t:'i',src:'media/photo-babylon.webp',sm:'media/photo-babylon-sm.webp',cat:'معماري',title:'فندق بابل — بغداد',brand:'تصوير رأفت حسين'},
-{d:'photo',t:'i',src:'media/photo-sunset.webp',sm:'media/photo-sunset-sm.webp',cat:'مناظر',title:'غروب بغداد',brand:'تصوير رأفت حسين'}];
+{d:'photo',t:'i',src:'media/photo-babylon-2.webp',sm:'media/photo-babylon-2-sm.webp',cat:'معماري',title:'بابل روتانا — زاوية منخفضة',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-babylon.webp',sm:'media/photo-babylon-sm.webp',cat:'معماري',title:'فندق بابل روتانا — بغداد',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-sunset.webp',sm:'media/photo-sunset-sm.webp',cat:'مناظر',title:'غروب بغداد',brand:'تصوير رأفت حسين'},
+{d:'directing',t:'v',src:'media/color-fiber-site.mp4',poster:'media/color-fiber-site-poster.webp',cat:'تلوين',title:'تلوين سينمائي — قبل وبعد · فرق الفايبر بالموقع',brand:'Earthlink'},
+{d:'directing',t:'v',src:'media/color-fiber-interview.mp4',poster:'media/color-fiber-interview-poster.webp',cat:'تلوين',title:'تلوين سينمائي — قبل وبعد · مقابلات الفنيين',brand:'Earthlink'},
+{d:'directing',t:'i',src:'media/bts-presenter-desk.webp',sm:'media/bts-presenter-desk-sm.webp',cat:'كواليس التصوير',title:'إضاءة وكادر المقدّم على المكتب',brand:'alwatani'},
+{d:'directing',t:'i',src:'media/bts-esports-crew.webp',sm:'media/bts-esports-crew-sm.webp',cat:'كواليس التصوير',title:'فريق الإنتاج — Earthlink Esports',brand:'Earthlink Esports'},
+{d:'photo',t:'i',src:'media/photo-glass-tower.webp',sm:'media/photo-glass-tower-sm.webp',cat:'معماري',title:'واجهة زجاجية — بغداد',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-tigris-night.webp',sm:'media/photo-tigris-night-sm.webp',cat:'مناظر',title:'دجلة ليلاً',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-sunset-skyline.webp',sm:'media/photo-sunset-skyline-sm.webp',cat:'مناظر',title:'غروب فوق أسطح بغداد',brand:'تصوير رأفت حسين'},
+{d:'photo',t:'i',src:'media/photo-sunset-rays.webp',sm:'media/photo-sunset-rays-sm.webp',cat:'مناظر',title:'أشعة الغروب',brand:'تصوير رأفت حسين'}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['كواليس التصوير'],photo:['معماري','مناظر']};let dcur='events',cats=CATS.events;
-let cur='الحدث',shown=[],idx=0,lim=9;
+const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['تلوين','كواليس التصوير'],photo:['معماري','مناظر']};let dcur='directing',cats=CATS.directing;
+let cur='تلوين',shown=[],idx=0,lim=9;
 const flt=document.getElementById('flt'),gal=document.getElementById('gal');
 const media=(w,big)=>w.t==='v'?(big?`<video src="${esc(w.src)}" poster="${esc(w.poster)}" controls autoplay playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture></video>`:`<img src="${esc(w.poster)}" alt="${esc(w.title)}" loading="lazy" decoding="async" draggable="false"><span class="play"></span>`):`<img src="${esc(big?w.src:w.sm)}" alt="${esc(w.title)}" ${big?'':'loading="lazy" decoding="async"'} draggable="false">`;
 const renderF=()=>{flt.innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('')};
@@ -317,7 +326,7 @@ document.getElementById('lbn').onclick=()=>show(idx+1);
 document.getElementById('lbp').onclick=()=>show(idx-1);
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx+1);if(e.key==='ArrowRight')show(idx-1)});
-const D=[['events','إدارة الفعاليات','تخطيط · تنفيذ · إدارة على الأرض'],['directing','الإخراج','إعلانات · أفلام قصيرة · ريلز'],['photo','التصوير','فوتوغرافي · سينمائي · تغطيات']];
+const D=[['directing','الإخراج','إعلانات · تلوين · ريلز'],['photo','التصوير','فوتوغرافي · معماري · مناظر'],['events','إدارة الفعاليات','تخطيط · تنفيذ · إدارة على الأرض']];
 const disc=document.getElementById('disc'),body=document.getElementById('discBody'),empty=document.getElementById('empty');
 const renderD=()=>{disc.innerHTML=D.map(d=>`<button role="tab" aria-selected="${d[0]===dcur}" data-d="${d[0]}"><b>${d[1]}</b><span>${d[2]}</span></button>`).join('');
 const ev=dcur==='events';body.hidden=false;empty.hidden=true;document.querySelector('.proj').hidden=!ev;cats=CATS[dcur];if(!cats.includes(cur)){cur=cats[0];lim=9}renderF();renderG()};
