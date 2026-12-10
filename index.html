@@ -4,251 +4,387 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>رأفت حسين — Raafat Hussein</title>
-<meta name="claude:search" content="بروفايل ومعرض أعمال شخصي باللغة العربية لمدير فعاليات ومخرج، يعرض الخبرة والخدمات وطريقة العمل ومعرض صور قابل للتصفية مع عارض بملء الشاشة، وقائمة العلامات التجارية ووسائل التواصل. تصميم مسرحي داكن بستارة عنابية وأشعة إضاءة، يشبه بورتفوليو احترافي أو كتيّب تعريفي.">
-<link rel="preload" as="image" href="media/hero-cut.webp" fetchpriority="high">
+<meta name="description" content="رأفت حسين — مدير فعاليات ومخرج ومصوّر من بغداد. Raafat Hussein — Events, Directing & Photography, Baghdad.">
+<meta name="theme-color" content="#160f44">
+<link rel="preload" as="image" href="media/hero-loop-poster.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Manrope:wght@400;500;700&family=Montserrat:wght@300;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: هادئ، واثق، فخم — مخرج يمسك المسرح بالكامل
-   IDEA: الصفحة تتصرف مثل خشبة مسرح وبرنامج حفل، والمعرض مثل شاشة العرض
-   PICTURE: خشبة مسرح SVG — ستارة عنابية وأشعة إضاءة على منصة
-   COLOUR+TYPE: عنابي مسرحي + عاجي + فيروزي حاد للإبراز / El Messiri + IBM Plex Sans Arabic
-   LAYOUT: هيرو، شريط خبرة، من أنا، معرض أعمال، خدمات، طريقة العمل، العلامات، تواصل */
-:root{color-scheme:light dark;--bg:light-dark(#f6f1ea,#140a0d);--ink:light-dark(#1d1114,#f3ece4);--mut:light-dark(#6b5a5d,#b9a9a6);--wine:#4a0f1d;--wine2:#2a0710;--card:light-dark(#fffaf4,#1f1014);--line:light-dark(#e4d8cc,#3a2026);--hi:#36d1c4;--gold:#e8c9a0;--acc:light-dark(#4a0f1d,#e8c9a0)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--wall:#160f44;--ink:#0b0a2e;--or:#f0983d;--or2:#d9781f;--gold:#e9b44c;--tl:#57bda7;--cy:#8fd0e0;--cream:#fbf8f1;--cream2:#f3eff8;--vi:#1b1440;--mut:#5c567a;--line:#e4dff0;
+--hd:"Montserrat","Alexandria",sans-serif;--bd:"Manrope","IBM Plex Sans Arabic",sans-serif;--ar:"Alexandria",sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"El Messiri",serif;line-height:1.15;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4vw,44px)}h3{font-size:20px}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-.lead{color:var(--mut);max-width:62ch;margin:.6em 0 0}
-.note{font-size:13px;color:var(--mut)}
-a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:80px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--wall);color:#fff;font:16px/1.8 var(--bd);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--hd);margin:0;line-height:1.25;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:300;letter-spacing:-.01em}
+h2 b{font-weight:700}
+a{color:inherit;text-decoration:none}
 img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent}
-:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
+.eb{display:flex;align-items:center;gap:14px;color:var(--or);font:600 12.5px/1 var(--hd);letter-spacing:.28em;text-transform:uppercase;margin-bottom:18px}
+.eb::before{content:"";width:34px;height:1.5px;background:currentColor}
+.eb.ar{letter-spacing:.06em;font-family:var(--ar);font-size:14px}
+.sub{color:var(--or);font-weight:600;margin:.8em 0 0;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px var(--bd);border:1px solid transparent;cursor:pointer;transition:transform .3s,background .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px)}
+.bo{background:linear-gradient(180deg,#f6a654,var(--or2));color:#1b1440;box-shadow:0 10px 30px -10px #f0983d99}
+.bl{border-color:#d9d3ea;color:var(--vi);background:#fff}
+.bg{border-color:#ffffff44;color:#fff;background:#ffffff0d}
+.arw{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#1b1440;color:#fff;font-size:13px}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.rv{will-change:transform,opacity}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}.wd>span{display:inline-block}
+/* side progress */
+#prog{position:fixed;left:10px;top:20vh;height:60vh;width:2px;background:#ffffff18;z-index:40;border-radius:2px}
+#prog i{position:absolute;inset:0 0 auto 0;height:0;background:var(--or);border-radius:2px;box-shadow:0 0 10px var(--or)}
+@media(max-width:700px){#prog{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div id="prog" aria-hidden="true"><i></i></div>
 
+<!-- ===== INTRO: الاسم يكتب نفسه ===== -->
 <style>
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--wine2) 92%,transparent);backdrop-filter:blur(8px);color:#f3ece4}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{font-family:"El Messiri",serif;font-size:21px;font-weight:700;text-decoration:none}
-.logo span{color:var(--hi)}
-.nav{display:flex;gap:4px;overflow-x:auto}
-.nav a{flex:none;padding:10px 12px;text-decoration:none;font-size:15px;opacity:.85;border-radius:8px}
-.nav a:hover{opacity:1;background:#ffffff14}
-@media(max-width:700px){.nav{width:100%;order:3}}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(90% 70% at 50% 40%,#231a5e,var(--wall) 60%,var(--ink));display:grid;place-items:center}
+#intro svg{width:min(78vw,620px);overflow:visible}
+#intro text{font-family:var(--ar);font-weight:700;font-size:150px;fill:#fff;fill-opacity:0;stroke:#fff;stroke-width:1.4;stroke-dasharray:1400;stroke-dashoffset:1400}
+#intro .en{position:absolute;top:calc(50% + min(14vw,100px));width:100%;text-align:center;font:500 12px var(--hd);letter-spacing:.7em;color:#ffffffb0;opacity:0;padding-inline-start:.7em}
+#intro.done{display:none}
 </style>
-<header class="top"><div class="wrap">
-  <a class="logo" href="#home">رأفت <span>حسين</span></a>
-  <nav class="nav">
-    <a href="#about">من أنا</a><a href="#work">الأعمال</a><a href="#services">الخدمات</a><a href="#process">طريقة العمل</a><a href="#contact">تواصل</a>
-  </nav>
-</div></header>
+<div id="intro" aria-hidden="true">
+  <svg viewBox="0 0 900 260"><text x="450" y="185" text-anchor="middle">رأفت حسين</text></svg>
+  <div class="en">RAAFAT HUSSEIN</div>
+</div>
 
+<!-- ===== HEADER ===== -->
 <style>
-.hero{background:radial-gradient(120% 90% at 50% 0%,#5c1426 0%,var(--wine) 40%,var(--wine2) 100%);color:#f3ece4}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(44px,7vw,78px)}
-.hero h1 small{display:block;font-size:.34em;color:var(--gold);font-weight:600;margin-bottom:12px;font-family:"IBM Plex Sans Arabic",sans-serif}
-.hero .en{font-family:Georgia,serif;letter-spacing:.02em;color:#cdbcb8;font-size:17px;margin:.4em 0 0;direction:ltr;text-align:right}
-.hero p.t{color:#e3d4cf;max-width:46ch;font-size:18px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.b1{background:var(--hi);color:#081a19}.b2{border-color:#ffffff55;color:#fff}
-.hero{padding-bottom:0;position:relative;overflow:hidden;isolation:isolate}
-.hero>.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.7) brightness(.6) blur(4px);transform:scale(1.06)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,#2a0710f2 0%,#2a0710cc 40%,#2a071066 75%,#2a071099 100%),linear-gradient(0deg,#1a0609 0%,transparent 30%)}
-.hero .b3{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 6px;color:#fff;font-weight:600;background:none;border:0;font:inherit;cursor:pointer}
-.hero .b3 i{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff88;display:grid;place-items:center;font-style:normal;font-size:14px}
-@media (prefers-reduced-motion:reduce){.hero>.bgv{display:none}}
-.stage{position:relative;aspect-ratio:5/8;width:min(100%,460px);margin-inline:auto;align-self:end;isolation:isolate}
-.stage::before{content:"";position:absolute;inset:4% -10% 0;background:radial-gradient(48% 42% at 50% 34%,#ffe7c455,#c2415e22 55%,transparent 72%);z-index:-1}
-.stage::after{content:"";position:absolute;left:-12%;right:-12%;bottom:0;height:16%;background:radial-gradient(50% 60% at 50% 100%,#fff3e033,transparent 70%);z-index:-1}
-.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;-webkit-mask:linear-gradient(#000 84%,transparent 99%);mask:linear-gradient(#000 84%,transparent 99%)}
-.beams{position:absolute;inset:-12% -30% 0;background:conic-gradient(from 180deg at 50% -8%,transparent 162deg,#ffe9cc2a 172deg,transparent 179deg,#36d1c426 188deg,transparent 198deg);animation:pulse 6s ease-in-out infinite alternate;pointer-events:none;z-index:-1}
-@keyframes pulse{from{opacity:.55}to{opacity:1}}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:400px}}
+.hd{position:fixed;inset:0 0 auto;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px max(3vw,14px);transition:background .4s,padding .4s}
+.hd.sc{background:#120c3acc;backdrop-filter:blur(12px);padding-block:10px;box-shadow:0 1px 0 #ffffff12}
+.hd.lt{background:#fbf8f1e6;color:var(--vi);box-shadow:0 1px 0 #1b14401a}
+.mb{justify-self:start;width:46px;height:46px;border-radius:50%;border:1px solid currentColor;border-color:#ffffff40;background:#ffffff0d;color:inherit;display:grid;place-items:center;cursor:pointer}
+.hd.lt .mb{border-color:#1b144033;background:#fff}
+.mb i,.mb i::before,.mb i::after{display:block;width:16px;height:1.6px;background:currentColor;border-radius:2px;position:relative}
+.mb i::before,.mb i::after{content:"";position:absolute;inset-inline:0}.mb i::before{top:-5px}.mb i::after{top:5px}
+.logo{justify-self:center;text-align:center;line-height:1}
+.logo b{display:block;font:700 22px var(--ar)}
+.logo b span{color:var(--or)}
+.logo small{display:block;font:500 9.5px var(--hd);letter-spacing:.55em;opacity:.7;margin-top:5px;padding-inline-start:.55em}
+.hd .bo{justify-self:end;min-height:42px;padding:0 6px 0 18px;padding-inline:18px 6px;font-size:14px}
+@media(max-width:560px){.hd .bo .t{display:none}.hd .bo{padding:0 6px}}
+/* full-screen menu */
+.mn{position:fixed;inset:0;z-index:60;background:linear-gradient(160deg,#1e1556,var(--ink));display:grid;align-content:center;padding:0 max(8vw,24px);clip-path:circle(0 at var(--mx,6%) 6%);transition:clip-path .8s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.mn.on{clip-path:circle(150% at var(--mx,6%) 6%);visibility:visible}
+.mn a{display:flex;align-items:baseline;gap:22px;font:300 clamp(34px,6vw,70px)/1.25 var(--hd);padding:6px 0;opacity:0;transform:translateY(30px);transition:.6s}
+.mn.on a{opacity:1;transform:none}
+.mn a:hover{color:var(--or)}.mn a em{font:600 14px var(--hd);color:var(--or);font-style:normal;letter-spacing:.2em}
+.mn .x{position:absolute;top:16px;inset-inline-start:max(3vw,14px)}
+.mn .ct{margin-top:40px;color:#ffffff99;font-size:15px;direction:ltr;text-align:right}
 </style>
-<section class="band hero" id="home"><video class="bgv" src="media/hero-loop.mp4" poster="media/hero-loop-poster.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true" disablepictureinpicture></video><div class="wrap">
-  <div>
-    <h1><small>مدير فعاليات · مخرج · منتج</small>رأفت حسين</h1>
-    <p class="en">Raafat Hussein — Events &amp; Production</p>
-    <p class="t">خلف الكاميرا من 2014، وأدير الفعاليات من 2016 — أبني الحدث والإعلان من الفكرة لحد آخر لقطة، لعلامات عالمية ومحلية بكل العراق.</p>
-    <div class="cta"><a class="btn b1" href="#contact">تواصل وياي</a><a class="btn b2" href="#work">شوف الأعمال</a><button class="b3" id="playMain"><i>▶</i>شاهد فيديو الحدث</button></div>
+<header class="hd" id="hd">
+  <button class="mb" id="mOpen" aria-label="القائمة"><i></i></button>
+  <a class="logo" href="#home"><b>رأفت <span>حسين</span></b><small>RAAFAT HUSSEIN</small></a>
+  <a class="btn bo" href="#contact"><span class="t">تواصل وياي</span><span class="arw">↗</span></a>
+</header>
+<nav class="mn" id="mn" aria-label="القائمة الرئيسية">
+  <button class="mb x" id="mClose" aria-label="إغلاق">✕</button>
+  <a href="#about"><em>01</em>من أنا</a>
+  <a href="#work"><em>02</em>الأعمال</a>
+  <a href="#services"><em>03</em>الخدمات</a>
+  <a href="#process"><em>04</em>طريقة العمل</a>
+  <a href="#contact"><em>05</em>تواصل</a>
+  <div class="ct">+964 771 424 7828 · raafat.h.faris@gmail.com · @raafat.24</div>
+</nav>
+
+<!-- ===== HERO: نافذة تنفتح على الحدث ===== -->
+<style>
+.hero{position:relative;height:320vh;background:var(--wall)}
+.hero .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
+.sky{position:absolute;inset:0;z-index:-2;background:radial-gradient(70% 60% at 50% 100%,#3a2b8c 0%,transparent 70%),linear-gradient(180deg,#0e0a33,var(--wall) 55%,#231a63)}
+.stars{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 42%,#fff9,transparent),radial-gradient(1.4px 1.4px at 44% 12%,#fff,transparent),radial-gradient(1px 1px at 63% 30%,#fffa,transparent),radial-gradient(1.3px 1.3px at 81% 16%,#fff,transparent),radial-gradient(1px 1px at 90% 48%,#fff8,transparent),radial-gradient(1px 1px at 6% 60%,#fff8,transparent),radial-gradient(1.2px 1.2px at 72% 58%,#fffb,transparent),radial-gradient(1px 1px at 35% 70%,#fff7,transparent),radial-gradient(1px 1px at 55% 52%,#fff9,transparent);animation:twk 4s ease-in-out infinite alternate}
+@keyframes twk{from{opacity:.45}to{opacity:1}}
+.arch{position:absolute;left:50%;bottom:0;translate:-50% 0;width:clamp(230px,24vw,360px);height:66vh;border-radius:999px 999px 0 0;overflow:hidden;z-index:1;box-shadow:0 0 0 1.5px #8fd0e0aa,0 0 40px 4px #57bda755,0 0 120px 10px #3a2b8c;background:#000}
+.arch video,.arch .pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#160f4400 50%,#160f44cc);opacity:var(--sh,1)}
+.me{position:absolute;left:50%;bottom:0;translate:-50% 0;height:56vh;width:auto;max-width:none;z-index:2;pointer-events:none;filter:drop-shadow(0 20px 40px #0b0a2e)}
+.side{position:absolute;top:50%;translate:0 -42%;width:min(32vw,400px);z-index:3}
+.side.r{right:max(5vw,20px)}.side.l{left:max(5vw,20px);direction:ltr;text-align:left}
+.side .k{font:600 12px var(--hd);letter-spacing:.3em;color:var(--or);text-transform:uppercase}
+.side.r .k{font-family:var(--ar);letter-spacing:.04em;font-size:14px}
+.side h1{font:700 clamp(36px,4.6vw,64px)/1.1 var(--ar);margin:.35em 0 .3em}
+.side.l h1{font:300 clamp(30px,3.6vw,50px)/1.1 var(--hd)}.side.l h1 b{font-weight:700;display:block}
+.side p{color:#ffffffc8;font-size:16px;margin:0 0 22px}
+.side.l p{font:600 15px var(--hd)}
+.row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid #ffffff1f}
+.row:last-child{border-bottom:1px solid #ffffff1f}
+.ico{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #f0983d88;color:var(--or);display:grid;place-items:center}
+.ico svg{width:17px;height:17px}
+.row b{display:block;font-weight:600;font-size:15.5px}.row small{color:#ffffff90;font-size:12.5px;letter-spacing:.12em}
+.slog{position:absolute;inset:0;z-index:4;display:grid;place-content:center;text-align:center;padding:0 20px;opacity:0;pointer-events:none}
+.slog h2{font:700 clamp(30px,5vw,64px)/1.2 var(--ar)}
+.slog p{font:600 clamp(11px,1.2vw,14px) var(--hd);letter-spacing:.32em;margin:.9em 0 0;direction:ltr}
+.slog .btn{pointer-events:auto;margin:30px auto 0}
+.bar{position:absolute;inset:auto max(3vw,14px) 22px;z-index:5;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:0;pointer-events:none}
+.pill{display:flex;align-items:center;gap:14px;padding:10px 20px 10px 12px;padding-inline:12px 20px;border-radius:16px;background:#160f44b8;border:1px solid #ffffff22;backdrop-filter:blur(10px)}
+.pill b{font-size:15px;display:block;line-height:1.3}.pill small{color:#ffffff99;font-size:12.5px}
+.cue{position:absolute;left:50%;bottom:16px;translate:-50% 0;z-index:6;font:600 10px var(--hd);letter-spacing:.5em;color:#ffffffaa;text-align:center;padding-inline-start:.5em}
+.cue::after{content:"";display:block;width:1px;height:34px;margin:8px auto 0;background:linear-gradient(#fff,transparent);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:900px){
+ .side{width:auto;inset-inline:20px;translate:none}
+ .side.r{top:86px;text-align:center}.side.r .row,.side.l{display:none}
+ .side.r p{margin-bottom:0}
+ .arch{width:min(58vw,300px);height:52vh}.me{height:46vh}
+ .side.r h1{margin:.2em 0}
+}
+</style>
+<section class="hero" id="home">
+ <div class="pin">
+  <div class="sky"></div><div class="stars"></div>
+  <div class="side r" id="sR">
+    <div class="k">مدير فعاليات · مخرج · مصوّر</div>
+    <h1>رأفت حسين</h1>
+    <p>أبني الحدث والإعلان من الفكرة لآخر لقطة — لعلامات عالمية ومحلية بكل العراق.</p>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><div><b>خلف الكاميرا من 2014</b><small>تصوير · إخراج · إنتاج</small></div></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>بغداد — العراق</b><small>فعاليات بكل المحافظات</small></div></div>
   </div>
-  <div class="stage"><div class="beams" aria-hidden="true"></div><img src="media/hero-cut.webp" alt="رأفت حسين" fetchpriority="high" decoding="async" draggable="false" width="1150" height="2259"></div>
-</div></section>
-
-<style>
-.stats{background:var(--wine2);color:#f3ece4;padding-block:30px}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.st b{display:block;font-family:"El Messiri",serif;font-size:clamp(26px,3.4vw,40px);color:var(--gold);line-height:1.15}
-.st span{font-size:14.5px;color:#cdbcb8}
-@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="band stats"><div class="wrap">
-  <div class="st"><b>منذ 2014</b><span>تصوير وإنتاج</span></div>
-  <div class="st"><b>10 سنوات</b><span>إدارة فعاليات</span></div>
-  <div class="st"><b>علامات عالمية</b><span>Samsung · Pepsi · Mirinda وغيرها</span></div>
-  <div class="st"><b>كل العراق</b><span>إعلانات، تغطيات، وفعاليات توزيع</span></div>
-</div></section>
-
-<style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center}
-.pic{aspect-ratio:4/5;border-radius:18px;background:linear-gradient(160deg,#5c1426,#1a0609);display:grid;place-items:center;color:#e8c9a0;font-family:"El Messiri",serif;font-size:20px;text-align:center;overflow:hidden;position:relative}
-.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
-.skills li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px;background:var(--card)}
-@media(max-width:760px){.about .wrap{grid-template-columns:1fr}.pic{max-width:380px;width:100%}}
-</style>
-<section class="band about" id="about"><div class="wrap">
-  <div class="pic"><img src="media/portrait-studio.webp" alt="رأفت حسين" loading="lazy" decoding="async" draggable="false" style="object-position:50% 30%"></div>
-  <div>
-    <h2>من أنا</h2>
-    <p class="lead">أنا رأفت حسين، مدير فعاليات ومخرج ومصوّر من بغداد. بديت مصوّر سنة 2014، ومن 2016 أدير الفعاليات وأشتغل على الإعلانات والتغطيات الإعلامية بكل العراق، وأمسك المشروع كامل: أكتب الفكرة، أبني الأجندة والميزانية، أدير الموردين وفرق الإنتاج والتصوير، وأكون على الأرض يوم الحدث.</p>
-    <p class="lead">اشتغلت ويا علامات مثل Samsung وPepsi وMirinda وغيرها من البراندات العالمية والمحلية.</p>
-    <ul class="skills">
-      <li>إدارة الفعاليات</li><li>الإخراج</li><li>التصوير السينمائي</li><li>الإشراف على المونتاج</li><li>الميزانيات والعقود</li><li>إدارة الموردين</li><li>إدارة فرق الإنتاج</li>
-    </ul>
+  <div class="side l" id="sL">
+    <div class="k">Events · Directing · Photography</div>
+    <h1>Raafat <b>Hussein</b></h1>
+    <p>From the first idea — to the final frame</p>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>10 Years of Events</b><small>SINCE 2016</small></div></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><div><b>Global &amp; Local Brands</b><small>SAMSUNG · PEPSI · EARTHLINK</small></div></div>
   </div>
+  <div class="arch" id="arch"><img class="pv" src="media/hero-loop-poster.webp" alt="" fetchpriority="high"><video id="hv" src="media/hero-loop.mp4" poster="media/hero-loop-poster.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true" disablepictureinpicture></video></div>
+  <img class="me" id="me" src="media/hero-cut.webp" alt="رأفت حسين" draggable="false" width="1150" height="2259">
+  <div class="slog" id="slog">
+    <h2>من الفكرة… لآخر لقطة</h2>
+    <p>EVENTS · DIRECTING · PHOTOGRAPHY</p>
+    <button class="btn bo" id="playMain">شاهد فيديو الحدث <span class="arw">▶</span></button>
+  </div>
+  <div class="bar" id="bar">
+    <div class="pill"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>بغداد، العراق</b><small>Baghdad · Iraq</small></div></div>
+    <div class="pill"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><div><b>منذ 2014</b><small>تصوير · إخراج · فعاليات</small></div></div>
+  </div>
+  <div class="cue" id="cue">SCROLL</div>
+ </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<style>
+.lt{background:var(--cream);color:var(--vi)}
+.lt .lead{color:var(--mut)}
+.about{padding:clamp(70px,9vw,130px) 0 clamp(60px,7vw,100px);background:radial-gradient(60% 50% at 0% 0%,#f3eff8,transparent),var(--cream)}
+.ab{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:start}
+.ab .lead{font-size:17px;margin:0 0 1em}
+.ab .p1{color:var(--vi);font-size:19px;font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px;padding:0;list-style:none}
+.tags li{display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500}
+.tags li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--or)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.pic{position:relative;border-radius:200px 200px 22px 22px;overflow:hidden;aspect-ratio:4/5;max-width:440px;margin-inline:auto;box-shadow:0 30px 60px -30px #1b144066}
+.pic img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:50% 30%}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(50px,6vw,80px)}
+.sc{position:relative;padding:24px 22px 26px;border-radius:20px;background:#fff;border:1px solid var(--line);overflow:hidden;box-shadow:0 20px 40px -30px #1b144055}
+.sc::after{content:"";position:absolute;width:120px;height:120px;inset:auto -40px -50px auto;inset-inline-end:-40px;border-radius:50%;background:radial-gradient(#f0983d33,transparent 70%)}
+.sc .ico{background:linear-gradient(180deg,#f6a654,var(--or2));border:0;color:#fff;border-radius:12px;width:44px;height:44px}
+.sc b{display:block;font:700 clamp(34px,3.6vw,46px)/1 var(--hd);margin:22px 0 8px;direction:ltr;text-align:right}
+.sc b sup{font-size:.4em;color:var(--or)}
+.sc span{color:var(--mut);font-size:14.5px}
+@media(max-width:900px){.ab{grid-template-columns:1fr}.pic{max-width:360px;width:100%}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="lt about" id="about"><div class="wrap">
+ <div class="ab">
+  <div>
+   <div class="eb ar">من أنا</div>
+   <h2 class="sp">مدير فعاليات ومخرج <b>يمسك الحدث من أوله لآخره</b></h2>
+   <p class="sub">إدارة فعاليات · إخراج · تصوير</p>
+   <p class="lead p1 rv" style="margin-top:26px">أنا رأفت حسين من بغداد. بديت مصوّر سنة 2014، ومن 2016 أدير الفعاليات وأشتغل على الإعلانات والتغطيات الإعلامية بكل العراق.</p>
+   <p class="lead rv">أمسك المشروع كامل: أكتب الفكرة، أبني الأجندة والميزانية، أدير الموردين وفرق الإنتاج والتصوير، وأكون على الأرض يوم الحدث. اشتغلت ويا رئاسة الوزراء، وعلامات مثل Samsung وPepsi وEarthlink وغيرها.</p>
+   <ul class="tags rv"><li>إدارة الفعاليات</li><li>الإخراج</li><li>التصوير السينمائي</li><li>التلوين والمونتاج</li><li>الميزانيات والعقود</li><li>إدارة الموردين</li></ul>
+   <div class="acts rv"><a class="btn bo" href="#work">شوف الأعمال <span class="arw">←</span></a><a class="btn bl" href="#contact">تواصل وياي</a></div>
+  </div>
+  <div class="pic rv"><img src="media/portrait-studio.webp" alt="رأفت حسين" loading="lazy" decoding="async" draggable="false" id="pImg"></div>
+ </div>
+ <div class="stats" id="stats">
+  <div class="sc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><b data-n="2014">0</b><span>سنة البداية بالتصوير</span></div>
+  <div class="sc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b data-n="10">0</b><span>سنوات بإدارة الفعاليات</span></div>
+  <div class="sc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><b data-n="16" data-s="+">0</b><span>جهة وعلامة اشتغلت وياها</span></div>
+  <div class="sc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><b data-n="3">0</b><span>خانات: إخراج · تصوير · فعاليات</span></div>
+ </div>
 </div></section>
 
+<!-- ===== WORK ===== -->
 <style>
-.work{background:var(--wine2);color:#f3ece4}
-.work .lead,.work .note{color:#cdbcb8}
+.work{position:relative;padding:clamp(80px,9vw,130px) 0;isolation:isolate;overflow:hidden}
+.work .bgi{position:absolute;inset:-15% 0;z-index:-2;background:url(media/photo-tigris-night.webp) center/cover;opacity:.28;filter:saturate(.7) hue-rotate(10deg)}
+.work::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--wall),#160f44d9 30%,#160f44e6 70%,var(--wall))}
+.work .lead{color:#ffffffb8;max-width:60ch}
+.disc{display:inline-flex;gap:6px;padding:6px;margin-top:34px;border-radius:18px;background:#ffffff0f;border:1px solid #ffffff1f;flex-wrap:wrap}
+.disc button{min-height:58px;padding:8px 22px;border-radius:13px;border:0;background:transparent;color:#fff;font:inherit;cursor:pointer;text-align:start;transition:background .3s}
+.disc button b{display:block;font:600 16px var(--ar)}.disc button span{font-size:12px;color:#ffffff90}
+.disc button[aria-selected=true]{background:#fff;color:var(--vi)}.disc button[aria-selected=true] span{color:var(--mut)}
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.flt button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid #ffffff33;background:transparent;color:#fff;font:inherit;font-size:14.5px;cursor:pointer}
+.flt button[aria-pressed=true]{background:linear-gradient(180deg,#f6a654,var(--or2));color:#1b1440;border-color:transparent;font-weight:600}
 .proj[hidden]{display:none}
-.proj{margin-top:26px;padding:20px 22px;border-inline-start:3px solid var(--gold);background:#ffffff08;border-radius:0 12px 12px 0;max-width:820px}
-.proj span{font-size:13px;color:var(--hi)}.proj h3{font-size:24px;margin:4px 0}.proj p{margin:0;color:#cdbcb8}
-.play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:#0d0407aa;border:1px solid #ffffff66;display:grid;place-items:center;z-index:1}
-.play::before{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff;margin-left:4px}
-.it video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.lb video{max-width:100%;max-height:calc(100vh - 150px);display:block;border-radius:8px;background:#000}
-.disc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:30px;border:1px solid #ffffff26;border-radius:16px;overflow:hidden}
-.disc button{min-height:64px;padding:10px 14px;background:transparent;border:0;border-inline-start:1px solid #ffffff1f;color:#f3ece4;font:inherit;cursor:pointer;text-align:center}
-.disc button:first-child{border-inline-start:0}
-.disc button b{display:block;font-family:"El Messiri",serif;font-size:clamp(17px,2.2vw,22px)}
-.disc button span{font-size:13px;color:#cdbcb8}
-.disc button[aria-selected=true]{background:linear-gradient(180deg,#e8c9a026,#e8c9a00d);box-shadow:inset 0 -3px 0 var(--gold)}
-.empty{margin-top:22px;padding:44px 20px;border:1px dashed #ffffff33;border-radius:16px;text-align:center;color:#cdbcb8}
-.empty b{display:block;font-family:"El Messiri",serif;font-size:24px;color:#f3ece4;margin-bottom:6px}
-.empty[hidden],#discBody[hidden]{display:none}
-@media(max-width:520px){.disc button span{display:none}}
-.more{display:block;margin:22px auto 0;min-height:46px;padding:0 26px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:inherit;font-weight:600;cursor:pointer}
-.more[hidden]{display:none}
-.flt{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
-.flt button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #ffffff33;background:transparent;color:#f3ece4;font:inherit;font-size:15px;cursor:pointer}
-.flt button[aria-pressed=true]{background:var(--gold);color:#2a0710;border-color:var(--gold)}
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
-.it{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;border:0;padding:0;cursor:zoom-in;background:#1f0b10;color:#fff;text-align:start;font:inherit}
-
-.it img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.it:hover img{transform:scale(1.04)}
-.it .ph{position:absolute;inset:0}
-.it .cap{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(transparent,#0d0407e6)}
-.it .cap b{display:block;font-size:16px}.it .cap span{font-size:13px;color:var(--hi)}
-.it::after{content:"";position:absolute;inset:0}
+.proj{margin-top:26px;padding:20px 24px;border-radius:18px;background:linear-gradient(90deg,#f0983d1f,#ffffff08);border:1px solid #f0983d55;max-width:820px}
+.proj span{font:600 11px var(--hd);letter-spacing:.25em;color:var(--or)}.proj h3{font:600 22px var(--ar);margin:6px 0}.proj p{margin:0;color:#ffffffb8}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.it{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;border:1px solid #ffffff1f;padding:0;cursor:zoom-in;background:#221a5a;color:#fff;text-align:start;font:inherit;box-shadow:0 20px 40px -24px #000}
+.it img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.it:hover img{transform:scale(1.06)}
+.it .cap{position:absolute;inset:auto 0 0 0;padding:50px 18px 16px;background:linear-gradient(transparent,#0b0a2ef0)}
+.it .cap b{display:block;font-size:15.5px;font-weight:600}.it .cap span{font:600 11.5px var(--bd);color:var(--or);letter-spacing:.04em}
+.it .no{position:absolute;top:14px;inset-inline-start:16px;font:700 13px var(--hd);color:#fff;letter-spacing:.1em;background:#160f4499;border:1px solid #ffffff2a;border-radius:999px;padding:4px 10px;backdrop-filter:blur(6px)}
+.play{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:#f0983de6;display:grid;place-items:center;z-index:1;box-shadow:0 0 0 10px #f0983d33}
+.play::before{content:"";border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #1b1440;margin-left:4px}
+.more{display:flex;margin:30px auto 0}.more[hidden]{display:none}
 @media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.gal{grid-template-columns:1fr}}
-.lb{position:fixed;inset:0;z-index:20;background:#0a0305f2;display:none;align-items:center;justify-content:center;padding:56px 12px}
+@media(max-width:520px){.gal{grid-template-columns:1fr}.disc{display:flex}.disc button{flex:1;padding:8px 10px;text-align:center}.disc button span{display:none}}
+.lb{position:fixed;inset:0;z-index:90;background:#0b0a2ef5;display:none;align-items:center;justify-content:center;padding:60px 12px}
 .lb.on{display:flex}
-.lb figure{margin:0;position:relative;max-width:min(1400px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center}
-.lb .fr{position:relative;max-height:calc(100vh - 150px)}
-.lb img{max-width:100%;max-height:calc(100vh - 150px);display:block;border-radius:8px}
-.lb .ph{width:min(900px,90vw);aspect-ratio:16/10;border-radius:8px}
+.lb figure{margin:0;position:relative;max-width:min(1400px,100%);display:flex;flex-direction:column;align-items:center}
+.lb .fr{position:relative}
+.lb img,.lb video{max-width:100%;max-height:calc(100vh - 160px);display:block;border-radius:12px;background:#000}
+.lb .fr::after{pointer-events:none;content:"© Raafat Hussein";position:absolute;inset:auto 14px 12px auto;color:#ffffffb0;font:600 13px var(--hd);letter-spacing:.1em;text-shadow:0 1px 4px #000}
 .lb .fr:has(video)::after{inset:14px 14px auto auto}
-.lb .fr::after{pointer-events:none;content:"© Raafat Hussein";position:absolute;inset:auto 14px 12px auto;color:#ffffffb0;font:600 14px Georgia,serif;text-shadow:0 1px 4px #000}
-.lb figcaption{color:#f3ece4;margin-top:12px;text-align:center}
-.lb figcaption span{color:var(--hi);font-size:14px;display:block}
-.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff44;background:#00000066;color:#fff;font-size:22px;cursor:pointer}
-.lb .x{top:12px;left:12px}.lb .p{right:12px;top:50%}.lb .n{left:12px;top:50%}
+.lb figcaption{margin-top:14px;text-align:center}.lb figcaption span{display:block;color:var(--or);font-size:13.5px}
+.lb button{position:absolute;width:50px;height:50px;border-radius:50%;border:1px solid #ffffff44;background:#ffffff12;color:#fff;font-size:20px;cursor:pointer}
+.lb .x{top:14px;left:14px}.lb .p{right:14px;top:50%}.lb .n{left:14px;top:50%}
 </style>
-<section class="band work" id="work"><div class="wrap">
-  <h2>معرض الأعمال</h2>
-  <p class="lead">أعمالي بثلاث خانات: إدارة الفعاليات، الإخراج، والتصوير. اضغط على أي عمل حتى تشوفه بالحجم الكامل.</p>
-  <div class="proj"><span>مشروع مختار</span><h3>حفل إطلاق تطبيق مبادرة وطن</h3><p>إطلاق منصة رقمية موحّدة للتقديم على الأراضي السكنية — حفل رسمي بحضور كبار المسؤولين والضيوف، بمسرح وشاشات LED وإضاءة وتغطية كاملة بالفيديو والصور.</p></div>
-  <div class="disc" id="disc" role="tablist"></div>
-  <div id="discBody"><div class="flt" id="flt" role="group" aria-label="تصفية الأعمال"></div>
+<section class="work" id="work">
+ <div class="bgi" id="wBg"></div>
+ <div class="wrap">
+  <div class="eb">Portfolio · معرض الأعمال</div>
+  <h2 class="sp">أعمالي <b>بثلاث خانات</b></h2>
+  <p class="lead rv" style="margin-top:12px">الإخراج، التصوير، وإدارة الفعاليات. اضغط على أي عمل حتى تشوفه بالحجم الكامل.</p>
+  <div class="disc rv" id="disc" role="tablist"></div>
+  <div class="proj" id="proj"><span>FEATURED · مشروع مختار</span><h3>حفل إطلاق تطبيق مبادرة وطن</h3><p>إطلاق منصة رقمية موحّدة للتقديم على الأراضي السكنية — حفل رسمي بحضور كبار المسؤولين، بمسرح وشاشات LED وإضاءة وتغطية كاملة بالفيديو والصور.</p></div>
+  <div class="flt" id="flt" role="group" aria-label="تصفية الأعمال"></div>
   <div class="gal" id="gal"></div>
-  <button class="more" id="more" hidden>عرض كل الصور</button></div>
-  <div class="empty" id="empty" hidden></div>
-</div></section>
+  <button class="btn bg more" id="more" hidden>عرض الكل</button>
+ </div>
+</section>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض العمل">
-  <button class="x" id="lbx" aria-label="إغلاق">×</button>
+  <button class="x" id="lbx" aria-label="إغلاق">✕</button>
   <button class="p" id="lbp" aria-label="السابق">→</button>
   <figure><div class="fr" id="lbf"></div><figcaption id="lbc"></figcaption></figure>
   <button class="n" id="lbn" aria-label="التالي">←</button>
 </div>
 
+<!-- ===== SERVICES: 01–06 ===== -->
 <style>
-.services{background:var(--card);border-bottom:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
-.sv{padding:24px;border-radius:16px;background:var(--bg);border:1px solid var(--line)}
-.sv svg{width:38px;height:38px;margin-bottom:12px;color:var(--hi)}
-.sv p{margin:.5em 0 0;color:var(--mut);font-size:15.5px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.svc{position:relative;padding:clamp(80px,9vw,130px) 0;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,var(--wall),#1d1552)}
+.svc .bgi{position:absolute;inset:-10% -5% -10% 40%;z-index:-1;background:url(media/photo-babylon.webp) center/cover;opacity:.22;-webkit-mask:linear-gradient(270deg,#000 30%,transparent);mask:linear-gradient(270deg,#000 30%,transparent)}
+.svc .sub{margin-top:.6em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px;max-width:820px}
+.sv{position:relative;padding:26px 24px;border-radius:20px;background:linear-gradient(160deg,#3a2c86b3,#221a5ab3);border:1px solid #ffffff1f;backdrop-filter:blur(8px);transition:transform .4s,border-color .4s}
+.sv:hover{transform:translateY(-4px);border-color:#f0983d88}
+.sv em{display:block;font:700 46px/1 var(--hd);font-style:normal;background:linear-gradient(180deg,#f6b36a,var(--or2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:22px;direction:ltr;text-align:right}
+.sv h3{font:600 18px var(--ar)}.sv p{margin:.5em 0 0;color:#ffffffb0;font-size:14.5px;line-height:1.7}
 @media(max-width:560px){.grid{grid-template-columns:1fr}}
 </style>
-<section class="band services" id="services"><div class="wrap">
-  <h2>شنو أقدّم</h2>
-  <p class="lead">من الفكرة والسكربت لحد يوم الحدث والتقرير الختامي.</p>
+<section class="svc" id="services"><div class="bgi" id="sBg"></div><div class="wrap">
+  <div class="eb">Services · الخدمات</div>
+  <h2 class="sp">ست خدمات <b>تحت سقف واحد</b></h2>
+  <p class="sub">من الفكرة والسكربت لحد يوم الحدث والتقرير الختامي</p>
   <div class="grid" id="svGrid"></div>
 </div></section>
 
+<!-- ===== PROCESS (مثل برنامج الحفل) ===== -->
 <style>
-.process ol{list-style:none;padding:0;margin:36px 0 0}
-.process li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
-.process li:last-child{border-bottom:1px solid var(--line)}
-.tm{font-family:"El Messiri",serif;font-size:26px;color:var(--acc);line-height:1.2}
-.process li p{margin:.3em 0 0;color:var(--mut)}
-@media(max-width:560px){.process li{grid-template-columns:1fr;gap:4px}}
+.process{padding:clamp(80px,9vw,130px) 0;background:linear-gradient(180deg,#f3eff8,var(--cream))}
+.tl{margin-top:40px;background:#fff;border-radius:26px;border:1px solid var(--line);padding:10px clamp(16px,3vw,34px);box-shadow:0 30px 60px -40px #1b144066}
+.st{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.st:last-child{border-bottom:0}
+.st.hl{margin:12px calc(-1*clamp(10px,2vw,20px));padding:20px clamp(10px,2vw,20px);border-radius:16px;background:linear-gradient(90deg,#fde7cf,#fff3e6);border:1px solid #f6c695}
+.tm{display:flex;gap:12px;align-items:flex-start}
+.tm .ico{border-radius:12px;width:44px;height:44px;border-color:#f0983d66;background:#fff7ee}
+.tm b{font:300 26px/1.1 var(--hd);display:block;direction:ltr;text-align:right}.tm small{color:var(--mut);font-size:12px}
+.tg{display:inline-block;font:700 10.5px var(--hd);letter-spacing:.18em;color:var(--or2);background:#fdebd8;border-radius:6px;padding:4px 9px;margin-bottom:8px}
+.st h3{font:600 19px var(--ar)}.st p{margin:.4em 0 0;color:var(--mut);font-size:15px}
+@media(max-width:600px){.st{grid-template-columns:1fr;gap:10px}}
 </style>
-<section class="band process" id="process"><div class="wrap">
-  <h2>طريقة العمل — مثل برنامج الحفل</h2>
-  <p class="lead">خمس مراحل واضحة، والعميل يعرف وين وصلنا بكل لحظة.</p>
-  <ol id="steps"></ol>
+<section class="lt process" id="process"><div class="wrap">
+  <div class="eb">Process · طريقة العمل</div>
+  <h2 class="sp">خمس مراحل <b>مثل برنامج الحفل</b></h2>
+  <p class="lead rv" style="margin-top:12px">والعميل يعرف وين وصلنا بكل لحظة.</p>
+  <div class="tl rv" id="steps"></div>
 </div></section>
 
+<!-- ===== CLIENTS marquee ===== -->
 <style>
-.clients{background:var(--card);border-block:1px solid var(--line)}
-.logos{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.logos span{padding:14px 22px;border:1px solid var(--line);border-radius:12px;background:var(--bg);font-weight:600;font-size:17px;direction:ltr}
+.cl{direction:ltr;padding:56px 0;background:var(--cream);color:var(--vi);overflow:hidden;border-top:1px solid var(--line)}
+.cl .eb{justify-content:center}.cl .eb::after{content:"";width:34px;height:1.5px;background:currentColor}
+.mq{display:flex;width:max-content;gap:14px;animation:mq 45s linear infinite;direction:ltr}
+.cl:hover .mq{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq span{flex:none;padding:16px 28px;border-radius:16px;background:#fff;border:1px solid var(--line);font:600 18px var(--hd);white-space:nowrap}
+.mq span.ar{font-family:var(--ar);color:var(--or2)}
 </style>
-<section class="band clients"><div class="wrap">
-  <h2>علامات اشتغلت وياها</h2>
-  <div class="logos" id="logos"></div>
-</div></section>
+<section class="cl" aria-label="علامات اشتغلت وياها">
+  <div class="eb">Clients · علامات اشتغلت وياها</div>
+  <div class="mq" id="logos"></div>
+</section>
 
+<!-- ===== CTA + CONTACT ===== -->
 <style>
-.contact{background:radial-gradient(100% 120% at 50% 100%,#5c1426,var(--wine2));color:#f3ece4;text-align:center}
-.contact .lead{margin-inline:auto;color:#e3d4cf}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1040px;margin:30px auto 0}
-.cc{padding:18px 12px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff22;text-decoration:none}
-.cc:hover{background:#ffffff1a}
-.cc b{display:block;font-size:14px;color:var(--gold);font-weight:600}
-.cc span{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-size:15.5px}
+.cta{padding:clamp(60px,7vw,100px) 0;background:var(--wall)}
+.panel{position:relative;overflow:hidden;border-radius:30px;padding:clamp(40px,6vw,80px) 24px;text-align:center;background:radial-gradient(70% 90% at 50% 0%,#4a3aa8,#2a1f6e 55%,#1c1450);border:1px solid #ffffff22;isolation:isolate}
+.panel::before,.panel::after{content:"";position:absolute;bottom:-30%;width:280px;height:420px;border:1.5px solid #ffffff14;border-radius:999px 999px 0 0;z-index:-1}
+.panel::before{left:-90px}.panel::after{right:-90px}
+.panel .k{font:600 12px var(--hd);letter-spacing:.3em;color:var(--or)}
+.panel h2{margin:.5em auto 0;max-width:20ch}
+.panel .lead{color:#ffffffb8;margin:14px auto 0;max-width:50ch}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:900px;margin:36px auto 0}
+.cc{padding:20px 12px;border-radius:18px;background:#ffffff12;border:1px solid #ffffff26;transition:.3s}
+.cc:hover{background:#ffffff1f;transform:translateY(-3px)}
+.cc b{display:block;font:600 10.5px var(--hd);letter-spacing:.3em;color:#ffffff99;margin-bottom:6px}
+.cc span{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font:600 15px var(--hd)}
+.cc:first-child span{color:var(--or)}
+.panel .bo{margin-top:34px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.cards{grid-template-columns:1fr}}
-footer{background:#0d0407;color:#8f7d7a;text-align:center;padding:22px 16px;font-size:14px}
+@media(max-width:440px){.cards{grid-template-columns:1fr}}
+footer{background:var(--wall);border-top:1px solid #ffffff14;padding:50px 0 26px;color:#ffffffb0;font-size:14.5px}
+.fg{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:30px}
+.fg h4{margin:0 0 14px;font:600 11px var(--hd);letter-spacing:.3em;color:#ffffff80}
+.fg a{display:block;padding:3px 0}.fg a:hover{color:var(--or)}
+.fl{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid #ffffff14;font-size:13px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+@media(max-width:800px){.fg{grid-template-columns:1fr 1fr}}
 </style>
-<section class="band contact" id="contact"><div class="wrap">
-  <h2>عندك فعالية أو إعلان جاي؟</h2>
+<section class="cta" id="contact"><div class="wrap">
+ <div class="panel rv">
+  <div class="k">LET'S WORK TOGETHER · خلّينا نشتغل سوا</div>
+  <h2 class="sp">عندك فعالية أو إعلان؟ <b>خلّينا نسوّيه سوا</b></h2>
   <p class="lead">احجي وياي عن الفكرة، وأرجعلك بتصوّر أولي وميزانية تقديرية.</p>
   <div class="cards">
-    <a class="cc" href="tel:+9647714247828"><b>الهاتف</b><span>0771 424 7828</span></a>
-    <a class="cc" href="https://wa.me/9647714247828"><b>واتساب</b><span>0771 424 7828</span></a>
-    <a class="cc" href="mailto:raafat.h.faris@gmail.com"><b>البريد</b><span>raafat.h.faris@gmail.com</span></a>
-    <a class="cc" href="https://instagram.com/raafat.24"><b>إنستغرام</b><span>@raafat.24</span></a>
+    <a class="cc" href="tel:+9647714247828"><b>PHONE</b><span>0771 424 7828</span></a>
+    <a class="cc" href="https://wa.me/9647714247828"><b>WHATSAPP</b><span>0771 424 7828</span></a>
+    <a class="cc" href="mailto:raafat.h.faris@gmail.com"><b>EMAIL</b><span>raafat.h.faris@gmail.com</span></a>
+    <a class="cc" href="https://instagram.com/raafat.24"><b>INSTAGRAM</b><span>@raafat.24</span></a>
   </div>
+  <a class="btn bo" href="https://wa.me/9647714247828">احجي وياي هسة <span class="arw">↗</span></a>
+ </div>
 </div></section>
-<footer>© 2026 رأفت حسين — Raafat Hussein · جميع الحقوق محفوظة · لا يُسمح بإعادة استخدام الصور أو الفيديوهات بدون إذن</footer>
-
+<footer><div class="wrap">
+ <div class="fg">
+  <div><a class="logo" href="#home" style="text-align:start"><b>رأفت <span>حسين</span></b><small>RAAFAT HUSSEIN</small></a><p style="margin:16px 0 0;max-width:34ch">مدير فعاليات ومخرج ومصوّر من بغداد — من الفكرة لآخر لقطة.</p></div>
+  <div><h4>الموقع</h4><a href="#about">من أنا</a><a href="#work">الأعمال</a><a href="#services">الخدمات</a><a href="#process">طريقة العمل</a></div>
+  <div><h4>الأعمال</h4><a href="#work" data-go="directing">الإخراج</a><a href="#work" data-go="photo">التصوير</a><a href="#work" data-go="events">إدارة الفعاليات</a></div>
+  <div><h4>تواصل</h4><a class="ltr" href="tel:+9647714247828">+964 771 424 7828</a><a href="mailto:raafat.h.faris@gmail.com">raafat.h.faris@gmail.com</a><a class="ltr" href="https://instagram.com/raafat.24">@raafat.24</a></div>
+ </div>
+ <div class="fl"><span>© 2026 رأفت حسين — جميع الحقوق محفوظة · لا يُسمح بإعادة استخدام الصور أو الفيديوهات بدون إذن</span><a href="#home" id="toTop">للأعلى ↑</a></div>
+</div></footer>
+<style>.nomo .hero{height:auto}.nomo .hero .pin{position:relative}.nomo .slog,.nomo #intro{display:none}.nomo .bar{opacity:1}</style>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
 <script>
 {
-/* المعرض: أضف صورة بكتابة اسم ملفها في src (مثلاً 'img/samsung-1.webp') */
 const P='إطلاق مبادرة وطن';
 const works=[
 {t:'i',src:'media/watan-welcome.webp',sm:'media/watan-welcome-sm.webp',cat:'الحدث',title:'لوحة الترحيب عند المدخل',brand:P},
@@ -306,61 +442,136 @@ const works=[
 {d:'photo',t:'i',src:'media/photo-sunset-skyline.webp',sm:'media/photo-sunset-skyline-sm.webp',cat:'مناظر',title:'غروب فوق أسطح بغداد',brand:'تصوير رأفت حسين'},
 {d:'photo',t:'i',src:'media/photo-sunset-rays.webp',sm:'media/photo-sunset-rays-sm.webp',cat:'مناظر',title:'أشعة الغروب',brand:'تصوير رأفت حسين'}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['تلوين','كواليس التصوير'],photo:['معماري','مناظر']};let dcur='directing',cats=CATS.directing;
-let cur='تلوين',shown=[],idx=0,lim=9;
-const flt=document.getElementById('flt'),gal=document.getElementById('gal');
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motion=!reduce&&window.gsap&&window.ScrollTrigger;
+if(!motion)document.documentElement.classList.add('nomo');
+
+/* ---------- المعرض ---------- */
+const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['تلوين','كواليس التصوير'],photo:['معماري','مناظر']};
+let dcur='directing',cats=CATS.directing,cur='تلوين',shown=[],idx=0,lim=9;
+const flt=$('#flt'),gal=$('#gal');
 const media=(w,big)=>w.t==='v'?(big?`<video src="${esc(w.src)}" poster="${esc(w.poster)}" controls autoplay playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture></video>`:`<img src="${esc(w.poster)}" alt="${esc(w.title)}" loading="lazy" decoding="async" draggable="false"><span class="play"></span>`):`<img src="${esc(big?w.src:w.sm)}" alt="${esc(w.title)}" ${big?'':'loading="lazy" decoding="async"'} draggable="false">`;
+const pad=n=>String(n).padStart(2,'0');
 const renderF=()=>{flt.innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('')};
-const renderG=()=>{shown=works.filter(w=>(w.d||'events')===dcur&&w.cat===cur);const more=document.getElementById('more');more.hidden=shown.length<=lim;more.textContent='عرض كل الصور ('+shown.length+')';
-gal.innerHTML=shown.slice(0,lim).map((w,i)=>`<button class="it" data-i="${i}" aria-label="${esc(w.title)}">${media(w)}<div class="cap"><span>${esc(w.cat)} · ${esc(w.brand)}</span><b>${esc(w.title)}</b></div></button>`).join('')};
+const renderG=()=>{shown=works.filter(w=>(w.d||'events')===dcur&&w.cat===cur);const more=$('#more');more.hidden=shown.length<=lim;more.textContent='عرض الكل ('+shown.length+')';
+ gal.innerHTML=shown.slice(0,lim).map((w,i)=>`<button class="it" data-i="${i}" aria-label="${esc(w.title)}">${media(w)}<span class="no">${pad(i+1)}</span><div class="cap"><span>${esc(w.cat)} · ${esc(w.brand)}</span><b>${esc(w.title)}</b></div></button>`).join('');
+ if(motion)gsap.from('#gal .it',{y:40,opacity:0,duration:.8,stagger:.06,ease:'power3.out',clearProps:'all'});
+ window.ScrollTrigger&&ScrollTrigger.refresh()};
 flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;lim=9;renderF();renderG()});
-document.getElementById('more').onclick=()=>{lim=999;renderG()};
-const lb=document.getElementById('lb'),lbf=document.getElementById('lbf'),lbc=document.getElementById('lbc');
-let last=null;
-const show=i=>{lbf.innerHTML='';idx=(i+shown.length)%shown.length;const w=shown[idx];lbf.innerHTML=media(w,1);lbc.innerHTML=`${esc(w.title)}<span>${esc(w.cat)} · ${esc(w.brand)}</span>`};
-const open=i=>{last=document.activeElement;show(i);lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('lbx').focus()};
-const close=()=>{lbf.innerHTML='';lb.classList.remove('on');document.body.style.overflow='';last&&last.focus()};
+$('#more').onclick=()=>{lim=999;renderG()};
+const lb=$('#lb'),lbf=$('#lbf'),lbc=$('#lbc');let last=null;
+const show=i=>{idx=(i+shown.length)%shown.length;const w=shown[idx];lbf.innerHTML=media(w,1);lbc.innerHTML=`${esc(w.title)}<span>${esc(w.cat)} · ${esc(w.brand)}</span>`};
+const open=i=>{last=document.activeElement;show(i);lb.classList.add('on');lenis&&lenis.stop();document.body.style.overflow='hidden';$('#lbx').focus()};
+const close=()=>{lbf.innerHTML='';lb.classList.remove('on');lenis&&lenis.start();document.body.style.overflow='';last&&last.focus()};
 gal.addEventListener('click',e=>{const b=e.target.closest('.it');if(b)open(+b.dataset.i)});
-document.getElementById('lbx').onclick=close;
-document.getElementById('lbn').onclick=()=>show(idx+1);
-document.getElementById('lbp').onclick=()=>show(idx-1);
+$('#lbx').onclick=close;$('#lbn').onclick=()=>show(idx+1);$('#lbp').onclick=()=>show(idx-1);
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
-document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx+1);if(e.key==='ArrowRight')show(idx-1)});
-const D=[['directing','الإخراج','إعلانات · تلوين · ريلز'],['photo','التصوير','فوتوغرافي · معماري · مناظر'],['events','إدارة الفعاليات','تخطيط · تنفيذ · إدارة على الأرض']];
-const disc=document.getElementById('disc'),body=document.getElementById('discBody'),empty=document.getElementById('empty');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx+1);if(e.key==='ArrowRight')show(idx-1)});
+const D=[['directing','الإخراج','إعلانات · تلوين · كواليس'],['photo','التصوير','معماري · مناظر'],['events','إدارة الفعاليات','تخطيط · تنفيذ · تغطية']];
+const disc=$('#disc');
 const renderD=()=>{disc.innerHTML=D.map(d=>`<button role="tab" aria-selected="${d[0]===dcur}" data-d="${d[0]}"><b>${d[1]}</b><span>${d[2]}</span></button>`).join('');
-const ev=dcur==='events';body.hidden=false;empty.hidden=true;document.querySelector('.proj').hidden=!ev;cats=CATS[dcur];if(!cats.includes(cur)){cur=cats[0];lim=9}renderF();renderG()};
+ $('#proj').hidden=dcur!=='events';cats=CATS[dcur];if(!cats.includes(cur)){cur=cats[0];lim=9}renderF();renderG()};
 disc.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dcur=b.dataset.d;renderD()});
-document.getElementById('playMain').onclick=()=>{cur='فيديو';lim=9;dcur='events';renderD();open(0)};
+$('#playMain').onclick=()=>{dcur='events';cur='فيديو';lim=9;renderD();open(0)};
+$$('[data-go]').forEach(a=>a.addEventListener('click',()=>{dcur=a.dataset.go;renderD()}));
 renderD();
 
-/* حماية الصور: منع القائمة والسحب والحفظ */
-document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.it,.lb,.pic,.stage'))e.preventDefault()});
+/* ---------- الخدمات، المراحل، العملاء ---------- */
+const sv=[['إدارة الفعاليات','مؤتمرات، إطلاق منتجات، فعاليات شركات ومهرجانات — من الأجندة لحد يوم الحدث.'],
+['الإعلانات والإخراج','فكرة، سكربت، ستوري بورد، تصوير وإشراف على المونتاج والتلوين.'],
+['فعاليات التوزيع والتفعيل','تفعيلات البراندات بالمولات والأسواق بكل المحافظات.'],
+['التغطية الإعلامية','فريق تصوير فيديو وفوتو وستوريات يغطي الحدث لحظة بلحظة.'],
+['الميزانيات والعقود','تسعير واضح، تفاوض ويا الموردين، وعقود تحمي المشروع.'],
+['الرعايات والشراكات','تفاوض على باقات الرعاية وتفعيلها على الأرض.']];
+$('#svGrid').innerHTML=sv.map((s,i)=>`<div class="sv"><em>${pad(i+1)}</em><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const ico='<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>';
+const st=[['FIRST','الفكرة','نفهم الهدف والجمهور، ونكتب المفهوم والرسالة اللي لازم توصل.'],
+['PLAN','التخطيط','الأجندة، الموقع، الجدول الزمني، والميزانية التفصيلية للموافقة.'],
+['PRODUCTION','الإنتاج','الموردين، الطباعة، المسرح والصوت والإضاءة، والمحتوى البصري.'],
+['SHOW DAY','يوم الحدث','إدارة كاملة على الأرض حسب برنامج تشغيل بالدقيقة.'],
+['WRAP-UP','بعد الحدث','تقرير ختامي بالصور والفيديو والأرقام.']];
+$('#steps').innerHTML=st.map((s,i)=>`<div class="st${i===3?' hl':''}"><div class="tm">${ico}<div><b>${pad(i+1)}</b><small>المرحلة</small></div></div><div><span class="tg">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p></div></div>`).join('');
+const L=['رئاسة الوزراء','Samsung','Pepsi','Mirinda','TECNO',"Lay's",'STING','Ferrero Rocher','Qi Card','Rafidain Bank','Ahli Iraqi Bank','Earthlink','alwatani','Tarabut','Global Tek','TTech'];
+$('#logos').innerHTML=[...L,...L].map((x,i)=>`<span class="${/[؀-ۿ]/.test(x)?'ar':''}"${i>=L.length?' aria-hidden="true"':''}>${esc(x)}</span>`).join('');
+
+/* ---------- حماية ---------- */
+document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.it,.lb,.pic,.arch'))e.preventDefault()});
 document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
 
-const ic={
-mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
-cam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>',
-star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
-gift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M3 13h18M12 9v12M12 9C9 3 5 6 8 9M12 9c3-6 7-3 4 0"/></svg>',
-case:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg>',
-hand:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 13l4 4 4-1 6-6-2-2-5 4M4 13l5-6 4 1"/></svg>'};
-const sv=[
-['mic','إدارة الفعاليات','مؤتمرات، إطلاق منتجات، فعاليات شركات ومهرجانات — من الأجندة لحد يوم الحدث.'],
-['cam','الإعلانات والإنتاج','فكرة، سكربت، ستوري بورد، تصوير وإشراف على المونتاج.'],
-['gift','فعاليات التوزيع والتفعيل','تفعيلات البراندات بالمولات والأسواق بكل المحافظات.'],
-['star','التغطية الإعلامية','فريق تصوير فيديو وفوتو وستوريات يغطي الحدث لحظة بلحظة.'],
-['case','الميزانيات والعقود','تسعير واضح، تفاوض ويا الموردين، وعقود تحمي المشروع.'],
-['hand','الرعايات والشراكات','تفاوض على باقات الرعاية وتفعيلها على الأرض.']];
-document.getElementById('svGrid').innerHTML=sv.map(s=>`<div class="sv">${ic[s[0]]}<h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
-const st=[
-['الفكرة','نفهم الهدف والجمهور، ونكتب المفهوم والرسالة اللي لازم توصل.'],
-['التخطيط','الأجندة، الموقع، الجدول الزمني، والميزانية التفصيلية للموافقة.'],
-['الإنتاج','الموردين، الطباعة، المسرح والصوت والإضاءة، والمحتوى البصري.'],
-['يوم الحدث','إدارة كاملة على الأرض حسب برنامج تشغيل بالدقيقة.'],
-['بعد الحدث','تقرير ختامي بالصور والفيديو والأرقام.']];
-document.getElementById('steps').innerHTML=st.map(s=>`<li><div class="tm">${s[0]}</div><p>${s[1]}</p></li>`).join('');
-document.getElementById('logos').innerHTML=['رئاسة الوزراء','Samsung','Pepsi','Mirinda','TECNO',"Lay's",'STING','Ferrero Rocher','Qi Card','Rafidain Bank','Ahli Iraqi Bank','Earthlink','alwatani','Tarabut','Global Tek','TTech'].map(x=>`<span>${esc(x)}</span>`).join('');
+/* ---------- القائمة والروابط ---------- */
+let lenis=null;
+const mn=$('#mn');
+const openMenu=()=>{mn.classList.add('on');lenis&&lenis.stop()};
+function closeMenu(){if(!mn.classList.contains('on'))return;mn.classList.remove('on');lenis&&lenis.start()}
+$('#mOpen').onclick=openMenu;$('#mClose').onclick=closeMenu;
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=a.getAttribute('href');const el=t==='#'||t==='#home'?document.body:$(t);if(!el)return;e.preventDefault();const wasMenu=mn.classList.contains('on');closeMenu();
+ const go=()=>lenis?lenis.scrollTo(el===document.body?0:el,{offset:t==='#work'?-20:0,duration:1.6}):(el===document.body?scrollTo({top:0}):el.scrollIntoView());wasMenu?setTimeout(go,350):go()});
+
+/* ---------- الحركة ---------- */
+const hd=$('#hd');
+addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>40),{passive:true});
+if(!motion){$('#intro').classList.add('done');$$('#stats b').forEach(b=>b.textContent=b.dataset.n+(b.dataset.s||''))}
+else{
+ gsap.registerPlugin(ScrollTrigger);
+ ScrollTrigger.config({ignoreMobileResize:true});
+ if(window.Lenis){lenis=new Lenis({lerp:.085,wheelMultiplier:.9,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+
+ /* 1) الاسم يكتب نفسه ثم يصعد */
+ const intro=$('#intro');lenis&&lenis.stop();scrollTo(0,0);
+ gsap.set(['#sR > *','#sL > *'],{y:30,opacity:0});gsap.set('#arch',{yPercent:45,opacity:0});gsap.set('#me',{yPercent:25,opacity:0});gsap.set('#hd',{yPercent:-120});
+ const startIntro=()=>{if(startIntro.d)return;startIntro.d=1;
+  gsap.timeline({onComplete:()=>{intro.classList.add('done');lenis&&lenis.start()}})
+  .to('#intro text',{strokeDashoffset:0,duration:2,ease:'power2.inOut'})
+  .to('#intro text',{fillOpacity:1,strokeOpacity:0,duration:.7},'-=.45')
+  .to('#intro .en',{opacity:1,letterSpacing:'.45em',duration:.7},'-=.5')
+  .to(['#intro svg','#intro .en'],{y:-60,opacity:0,duration:.6,ease:'power2.in'},'+=.35')
+  .to(intro,{yPercent:-100,duration:1,ease:'expo.inOut'},'-=.25')
+  .to('#hd',{yPercent:0,duration:.9,ease:'expo.out'},'-=.35')
+  .to('#arch',{yPercent:0,opacity:1,duration:1.4,ease:'expo.out'},'<')
+  .to('#me',{yPercent:0,opacity:1,duration:1.3,ease:'expo.out'},'<.15')
+  .to(['#sR > *','#sL > *'],{y:0,opacity:1,stagger:.06,duration:.9,ease:'power3.out'},'<.1')};
+ (document.fonts?document.fonts.ready:Promise.resolve()).then(startIntro);setTimeout(startIntro,2500);
+
+ /* 2) النافذة تنفتح على الحدث مع السكرول */
+ const arch=$('#arch'),dim=document.createElement('div');dim.style.cssText='position:absolute;inset:0;background:radial-gradient(80% 70% at 50% 50%,#0b0a2e66,#0b0a2ecc);opacity:0;z-index:1';arch.appendChild(dim);
+ gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom bottom',scrub:1,
+   onUpdate:s=>{const on=s.progress>.7;$('#slog').style.pointerEvents=on?'auto':'none';$('#bar').style.pointerEvents=on?'auto':'none'}}})
+  .to('#arch',{width:'100vw',height:'100vh',borderRadius:0,boxShadow:'0 0 0 0 #0000',ease:'power2.inOut',duration:1},0)
+  .to('#arch',{'--sh':0,duration:.5},0)
+  .to('#sR',{x:90,opacity:0,duration:.45,ease:'power1.in'},0)
+  .to('#sL',{x:-90,opacity:0,duration:.45,ease:'power1.in'},0)
+  .to('#me',{scale:1.3,yPercent:18,opacity:0,duration:.6,ease:'power1.in'},0)
+  .to('#cue',{opacity:0,duration:.15},0)
+  .to(dim,{opacity:1,duration:.4},.6)
+  .to('#slog',{opacity:1,duration:.3},.78)
+  .from('#slog h2,#slog p,#slog .btn',{y:50,opacity:0,stagger:.06,duration:.35},.78)
+  .to('#bar',{opacity:1,duration:.3},.9)
+  .to({},{duration:.35});
+
+ /* 3) العناوين تطلع كلمة كلمة */
+ const mk=w=>{const o=document.createElement('span');o.className='wd';const i=document.createElement('span');i.textContent=w;o.appendChild(i);return o};
+ const splitInto=(src,dst)=>src.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;dst.append(/^\s+$/.test(w)?document.createTextNode(w):mk(w))});
+ $$('.sp').forEach(h=>{const out=document.createDocumentFragment();[...h.childNodes].forEach(n=>{if(n.nodeType===3)splitInto(n,out);else{const c=n.cloneNode(false);splitInto(n,c);out.append(c)}});h.replaceChildren(out);
+  gsap.from(h.querySelectorAll('.wd>span'),{yPercent:110,duration:1,stagger:.06,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 86%'}})});
+ $$('.eb,.sub').forEach(e=>gsap.from(e,{opacity:0,x:30,duration:.9,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 90%'}}));
+ $$('.rv').forEach(e=>gsap.from(e,{y:50,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 88%'}}));
+ ScrollTrigger.batch('.sc,.sv,.st,.cc',{start:'top 90%',once:true,onEnter:b=>gsap.from(b,{y:60,opacity:0,duration:1,stagger:.1,ease:'power3.out'})});
+
+ /* 4) الأرقام تعد */
+ ScrollTrigger.create({trigger:'#stats',start:'top 85%',once:true,onEnter:()=>$$('#stats b').forEach(b=>{const n=+b.dataset.n,o={v:n>1000?n-30:0};gsap.to(o,{v:n,duration:2,ease:'power2.out',onUpdate:()=>{b.innerHTML=Math.round(o.v)+(b.dataset.s?`<sup>${b.dataset.s}</sup>`:'')}})})});
+
+ /* 5) بارالاكس */
+ gsap.fromTo('#wBg',{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:'.work',scrub:true}});
+ gsap.fromTo('#sBg',{yPercent:-10},{yPercent:10,ease:'none',scrollTrigger:{trigger:'.svc',scrub:true}});
+ gsap.fromTo('#pImg',{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:'.pic',scrub:true}});
+
+ /* 6) الهيدر يتبدّل فوق الأقسام الفاتحة + شريط التقدّم */
+ $$('section.lt').forEach(s=>ScrollTrigger.create({trigger:s,start:'top 60px',end:'bottom 60px',onToggle:t=>hd.classList.toggle('lt',t.isActive)}));
+ const pb=$('#prog i');ScrollTrigger.create({start:0,end:'max',onUpdate:s=>pb.style.height=(s.progress*100)+'%'});
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
 }
 </script>
 </body>
