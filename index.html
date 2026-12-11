@@ -442,7 +442,8 @@ const works=[
 {d:'photo',t:'i',src:'media/photo-tigris-night.webp',sm:'media/photo-tigris-night-sm.webp',cat:'مناظر',title:'دجلة ليلاً',brand:'تصوير رأفت حسين'},
 {d:'photo',t:'i',src:'media/photo-sunset-skyline.webp',sm:'media/photo-sunset-skyline-sm.webp',cat:'مناظر',title:'غروب فوق أسطح بغداد',brand:'تصوير رأفت حسين'},
 {d:'photo',t:'i',src:'media/photo-sunset-rays.webp',sm:'media/photo-sunset-rays-sm.webp',cat:'مناظر',title:'أشعة الغروب',brand:'تصوير رأفت حسين'},
-{d:'directing',t:'ig',src:'https://www.instagram.com/reel/DSnKS3LkhCX/',cat:'تقارير',title:'تقرير مصوّر — من إعداد وإخراج رأفت حسين',brand:'Instagram Reel'}];
+{d:'directing',t:'ig',src:'https://www.instagram.com/reel/DSnKS3LkhCX/',cat:'تقارير',title:'تقرير مصوّر — من إعداد وإخراج رأفت حسين',brand:'Instagram Reel'},
+{d:'directing',t:'ig',src:'https://www.instagram.com/reel/DU_YU85jeD8/',cat:'من إخراجي',title:'عمل من إخراج رأفت حسين',brand:'Instagram Reel'}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -451,8 +452,8 @@ const motion=!reduce&&window.gsap&&window.ScrollTrigger;
 if(!motion)document.documentElement.classList.add('nomo');
 
 /* ---------- المعرض ---------- */
-const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['تلوين','تقارير','كواليس التصوير'],photo:['معماري','مناظر']};
-let dcur='directing',cats=CATS.directing,cur='تلوين',shown=[],idx=0,lim=9;
+const CATS={events:['الحدث','فيديو','خلف الكواليس'],directing:['من إخراجي','تلوين','تقارير','كواليس التصوير'],photo:['معماري','مناظر']};
+let dcur='directing',cats=CATS.directing,cur='من إخراجي',shown=[],idx=0,lim=9;
 const flt=$('#flt'),gal=$('#gal');
 const ig=(w,big)=>big?`<iframe src="${esc(w.src)}embed/" title="${esc(w.title)}" allowfullscreen scrolling="no" style="display:block;width:min(420px,92vw);height:min(760px,calc(100vh - 160px));border:0;border-radius:12px;background:#fff"></iframe>`:`<span class="igt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><small>INSTAGRAM REEL</small></span><span class="play"></span>`;
 const media=(w,big)=>w.t==='ig'?ig(w,big):w.t==='v'?(big?`<video src="${esc(w.src)}" poster="${esc(w.poster)}" controls autoplay playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture></video>`:`<img src="${esc(w.poster)}" alt="${esc(w.title)}" loading="lazy" decoding="async" draggable="false"><span class="play"></span>`):`<img src="${esc(big?w.src:w.sm)}" alt="${esc(w.title)}" ${big?'':'loading="lazy" decoding="async"'} draggable="false">`;
