@@ -105,12 +105,12 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 .hb video,.hb .pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
 .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b0a2e8c 0%,#0b0a2e00 26%,#0b0a2e14 52%,#0b0a2ef0 100%),linear-gradient(90deg,#0b0a2e00 42%,#0b0a2e9e)}
 .lb{position:absolute;inset-inline:0;height:0;background:#050414;z-index:3}.lb.t{top:0}.lb.b{bottom:0}
-.hc{position:absolute;inset-inline-start:max(5vw,20px);bottom:clamp(74px,12vh,130px);width:min(760px,90vw);z-index:2}
-.hc .k{color:var(--or);font:600 15px var(--ar);display:flex;align-items:center;gap:12px}
+.hc{position:absolute;inset-inline-start:max(5vw,20px);bottom:clamp(70px,11vh,120px);width:min(600px,90vw);z-index:2}
+.hc .k{color:var(--or);font:600 14px var(--ar);display:flex;align-items:center;gap:12px}
 .hc .k::before{content:"";width:34px;height:1.5px;background:currentColor}
-.hc h1{font:700 clamp(54px,8.6vw,132px)/1.02 var(--ar);margin:.16em 0 .1em;text-shadow:0 12px 50px #0b0a2e99}
-.hc .en{font:500 clamp(11px,1.05vw,13px)/1.9 var(--hd);letter-spacing:.42em;color:#ffffffcc;direction:ltr;text-align:right}
-.hc p{font-size:clamp(16px,1.35vw,19px);color:#ffffffde;margin:16px 0 28px;max-width:44ch}
+.hc h1{font:700 clamp(40px,4.6vw,70px)/1.1 var(--ar);margin:.2em 0 .14em;text-shadow:0 12px 50px #0b0a2e99}
+.hc .en{font:500 11px/1.9 var(--hd);letter-spacing:.34em;color:#ffffffcc;direction:ltr;text-align:right}
+.hc p{font-size:16px;color:#ffffffde;margin:14px 0 26px;max-width:46ch}
 .hacts{display:flex;gap:12px;flex-wrap:wrap}
 .btn.gl{background:#ffffff14;border-color:#ffffff47;color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.btn.gl:hover{background:#ffffff29}
 .meta{position:absolute;inset-inline-end:max(5vw,20px);bottom:clamp(74px,12vh,130px);z-index:2;display:grid;gap:10px;text-align:left;font:500 13.5px var(--ar);color:#ffffffb3}
@@ -125,9 +125,9 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 @media(max-width:700px){
  .shade{background:linear-gradient(180deg,#0b0a2e99 0%,#0b0a2e00 22%,#0b0a2e26 45%,#0b0a2ef7 82%)}
  .hc{inset-inline:20px;width:auto;bottom:84px;text-align:center}
- .hc .k{justify-content:center}.hc .k::before{display:none}
- .hc h1{font-size:clamp(50px,15vw,72px)}
- .hc .en{text-align:center;letter-spacing:.24em}
+ .hc .k{justify-content:center;font-size:13px}.hc .k::before{display:none}
+ .hc h1{font-size:clamp(36px,10.5vw,46px)}
+ .hc .en{text-align:center;letter-spacing:.2em;font-size:10px}
  .hc p{margin:14px auto 24px}
  .hacts{flex-direction:column;align-items:stretch}.hacts .btn{justify-content:center}
 }
@@ -296,13 +296,16 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 
 <!-- ===== CLIENTS marquee ===== -->
 <style>
-.cl{direction:ltr;padding:56px 0;background:var(--cream);color:var(--vi);overflow:hidden;border-top:1px solid var(--line)}
+.cl{direction:ltr;padding:clamp(60px,6vw,90px) 0;background:var(--cream);color:var(--vi);overflow:hidden;border-top:1px solid var(--line)}
 .cl .eb{justify-content:center}.cl .eb::after{content:"";width:34px;height:1.5px;background:currentColor}
 .mq{display:flex;width:max-content;gap:14px;animation:mq 45s linear infinite;direction:ltr}
 .cl:hover .mq{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
-.mq span{flex:none;padding:16px 28px;border-radius:16px;background:#fff;border:1px solid var(--line);font:600 18px var(--hd);white-space:nowrap}
-.mq span.ar{font-family:var(--ar);color:var(--or2)}
+.mq{gap:18px}
+.mq .lg{flex:none;width:clamp(170px,15vw,230px);height:clamp(96px,8.4vw,124px);display:grid;place-items:center;padding:18px 26px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -32px #1b144066}
+.mq .lg img{max-width:100%;max-height:clamp(40px,3.6vw,58px);width:auto;height:auto;object-fit:contain}
+.mq .lg span{font:700 clamp(18px,1.6vw,22px)/1.2 var(--hd);text-align:center;white-space:nowrap}
+.mq .lg span.ar{font-family:var(--ar);color:var(--or2)}
 </style>
 <section class="cl" aria-label="علامات اشتغلت وياها">
   <div class="eb">Clients · علامات اشتغلت وياها</div>
@@ -492,8 +495,9 @@ const st=[['FIRST','الفكرة','نفهم الهدف والجمهور، ونك
 ['SHOW DAY','يوم الحدث','إدارة كاملة على الأرض حسب برنامج تشغيل بالدقيقة.'],
 ['WRAP-UP','بعد الحدث','تقرير ختامي بالصور والفيديو والأرقام.']];
 $('#steps').innerHTML=st.map((s,i)=>`<div class="st${i===3?' hl':''}"><div class="tm">${ico}<div><b>${pad(i+1)}</b><small>المرحلة</small></div></div><div><span class="tg">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p></div></div>`).join('');
-const L=['رئاسة الوزراء','Samsung','Pepsi','Mirinda','TECNO',"Lay's",'STING','Ferrero Rocher','Qi Card','Rafidain Bank','Ahli Iraqi Bank','Earthlink','alwatani','Tarabut','Global Tek','TTech'];
-$('#logos').innerHTML=[...L,...L].map((x,i)=>`<span class="${/[؀-ۿ]/.test(x)?'ar':''}"${i>=L.length?' aria-hidden="true"':''}>${esc(x)}</span>`).join('');
+/* العملاء: إذا للعميل ملف لوكو بمجلد media/logos يطلع اللوكو، وإذا لا يطلع الاسم */
+const L=[['رئاسة الوزراء'],['Samsung','samsung.svg'],['Pepsi'],['Mirinda'],['TECNO'],["Lay's"],['STING'],['Ferrero Rocher'],['Qi Card'],['Rafidain Bank'],['Ahli Iraqi Bank'],['Earthlink'],['alwatani'],['Tarabut'],['Global Tek'],['TTech']];
+$('#logos').innerHTML=[...L,...L].map(([n,f],i)=>`<div class="lg"${i>=L.length?' aria-hidden="true"':''}>${f?`<img src="media/logos/${f}" alt="${esc(n)}" loading="lazy" draggable="false">`:`<span class="${/[؀-ۿ]/.test(n)?'ar':''}">${esc(n)}</span>`}</div>`).join('');
 
 /* ---------- حماية ---------- */
 document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.it,.lb,.pic,.arch'))e.preventDefault()});
