@@ -48,7 +48,7 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 
 <!-- ===== INTRO: الاسم يكتب نفسه ===== -->
 <style>
-#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(90% 70% at 50% 40%,#231a5e,var(--wall) 60%,var(--ink));display:grid;place-items:center}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(75% 65% at 50% 45%,#160f44a6,#0b0a2ee0);display:grid;place-items:center}
 #intro svg{width:min(78vw,620px);overflow:visible}
 #intro text{font-family:var(--ar);font-weight:700;font-size:150px;fill:#fff;fill-opacity:0;stroke:#fff;stroke-width:1.4;stroke-dasharray:1400;stroke-dashoffset:1400}
 #intro .en{position:absolute;top:calc(50% + min(14vw,100px));width:100%;text-align:center;font:500 12px var(--hd);letter-spacing:.7em;color:#ffffffb0;opacity:0;padding-inline-start:.7em}
@@ -62,7 +62,7 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 <!-- ===== HEADER ===== -->
 <style>
 .hd{position:fixed;inset:0 0 auto;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px max(3vw,14px);transition:background .4s,padding .4s}
-.hd.sc{background:#120c3acc;backdrop-filter:blur(12px);padding-block:10px;box-shadow:0 1px 0 #ffffff12}
+.hd.scd{background:#120c3acc;backdrop-filter:blur(12px);padding-block:10px;box-shadow:0 1px 0 #ffffff12}
 .hd.lt{background:#fbf8f1e6;color:var(--vi);box-shadow:0 1px 0 #1b14401a}
 .mb{justify-self:start;width:46px;height:46px;border-radius:50%;border:1px solid currentColor;border-color:#ffffff40;background:#ffffff0d;color:inherit;display:grid;place-items:center;cursor:pointer}
 .hd.lt .mb{border-color:#1b144033;background:#fff}
@@ -98,76 +98,54 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
   <div class="ct">+964 771 424 7828 · raafat.h.faris@gmail.com · @raafat.24</div>
 </nav>
 
-<!-- ===== HERO: نافذة تنفتح على الحدث ===== -->
+<!-- ===== HERO: بلوك فيديو الحدث بكامل الشاشة ===== -->
 <style>
-.hero{position:relative;height:320vh;background:var(--wall)}
-.hero .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
-.sky{position:absolute;inset:0;z-index:-2;background:radial-gradient(70% 60% at 50% 100%,#3a2b8c 0%,transparent 70%),linear-gradient(180deg,#0e0a33,var(--wall) 55%,#231a63)}
-.stars{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 42%,#fff9,transparent),radial-gradient(1.4px 1.4px at 44% 12%,#fff,transparent),radial-gradient(1px 1px at 63% 30%,#fffa,transparent),radial-gradient(1.3px 1.3px at 81% 16%,#fff,transparent),radial-gradient(1px 1px at 90% 48%,#fff8,transparent),radial-gradient(1px 1px at 6% 60%,#fff8,transparent),radial-gradient(1.2px 1.2px at 72% 58%,#fffb,transparent),radial-gradient(1px 1px at 35% 70%,#fff7,transparent),radial-gradient(1px 1px at 55% 52%,#fff9,transparent);animation:twk 4s ease-in-out infinite alternate}
-@keyframes twk{from{opacity:.45}to{opacity:1}}
-.arch{position:absolute;left:50%;bottom:0;translate:-50% 0;width:clamp(230px,24vw,360px);height:66vh;border-radius:999px 999px 0 0;overflow:hidden;z-index:1;box-shadow:0 0 0 1.5px #8fd0e0aa,0 0 40px 4px #57bda755,0 0 120px 10px #3a2b8c;background:#000}
-.arch video,.arch .pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#160f4400 50%,#160f44cc);opacity:var(--sh,1)}
-.me{position:absolute;left:50%;bottom:0;translate:-50% 0;height:56vh;width:auto;max-width:none;z-index:2;pointer-events:none;filter:drop-shadow(0 20px 40px #0b0a2e)}
-.side{position:absolute;top:50%;translate:0 -42%;width:min(32vw,400px);z-index:3}
-.side.r{right:max(5vw,20px)}.side.l{left:max(5vw,20px);direction:ltr;text-align:left}
-.side .k{font:600 12px var(--hd);letter-spacing:.3em;color:var(--or);text-transform:uppercase}
-.side.r .k{font-family:var(--ar);letter-spacing:.04em;font-size:14px}
-.side h1{font:700 clamp(36px,4.6vw,64px)/1.1 var(--ar);margin:.35em 0 .3em}
-.side.l h1{font:300 clamp(30px,3.6vw,50px)/1.1 var(--hd)}.side.l h1 b{font-weight:700;display:block}
-.side p{color:#ffffffc8;font-size:16px;margin:0 0 22px}
-.side.l p{font:600 15px var(--hd)}
-.row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid #ffffff1f}
-.row:last-child{border-bottom:1px solid #ffffff1f}
-.ico{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #f0983d88;color:var(--or);display:grid;place-items:center}
-.ico svg{width:17px;height:17px}
-.row b{display:block;font-weight:600;font-size:15.5px}.row small{color:#ffffff90;font-size:12.5px;letter-spacing:.12em}
-.slog{position:absolute;inset:0;z-index:4;display:grid;place-content:center;text-align:center;padding:0 20px;opacity:0;pointer-events:none}
-.slog h2{font:700 clamp(30px,5vw,64px)/1.2 var(--ar)}
-.slog p{font:600 clamp(11px,1.2vw,14px) var(--hd);letter-spacing:.32em;margin:.9em 0 0;direction:ltr}
-.slog .btn{pointer-events:auto;margin:30px auto 0}
-.bar{position:absolute;inset:auto max(3vw,14px) 22px;z-index:5;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:0;pointer-events:none}
-.pill{display:flex;align-items:center;gap:14px;padding:10px 20px 10px 12px;padding-inline:12px 20px;border-radius:16px;background:#160f44b8;border:1px solid #ffffff22;backdrop-filter:blur(10px)}
-.pill b{font-size:15px;display:block;line-height:1.3}.pill small{color:#ffffff99;font-size:12.5px}
-.cue{position:absolute;left:50%;bottom:16px;translate:-50% 0;z-index:6;font:600 10px var(--hd);letter-spacing:.5em;color:#ffffffaa;text-align:center;padding-inline-start:.5em}
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;background:var(--ink)}
+.hb{position:absolute;inset:0;overflow:hidden;isolation:isolate;clip-path:inset(0 0 0 0 round 0px)}
+.hb video,.hb .pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
+.shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b0a2e8c 0%,#0b0a2e00 26%,#0b0a2e14 52%,#0b0a2ef0 100%),linear-gradient(90deg,#0b0a2e00 42%,#0b0a2e9e)}
+.lb{position:absolute;inset-inline:0;height:0;background:#050414;z-index:3}.lb.t{top:0}.lb.b{bottom:0}
+.hc{position:absolute;inset-inline-start:max(5vw,20px);bottom:clamp(74px,12vh,130px);width:min(760px,90vw);z-index:2}
+.hc .k{color:var(--or);font:600 15px var(--ar);display:flex;align-items:center;gap:12px}
+.hc .k::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hc h1{font:700 clamp(54px,8.6vw,132px)/1.02 var(--ar);margin:.16em 0 .1em;text-shadow:0 12px 50px #0b0a2e99}
+.hc .en{font:500 clamp(11px,1.05vw,13px)/1.9 var(--hd);letter-spacing:.42em;color:#ffffffcc;direction:ltr;text-align:right}
+.hc p{font-size:clamp(16px,1.35vw,19px);color:#ffffffde;margin:16px 0 28px;max-width:44ch}
+.hacts{display:flex;gap:12px;flex-wrap:wrap}
+.btn.gl{background:#ffffff14;border-color:#ffffff47;color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.btn.gl:hover{background:#ffffff29}
+.meta{position:absolute;inset-inline-end:max(5vw,20px);bottom:clamp(74px,12vh,130px);z-index:2;display:grid;gap:10px;text-align:left;font:500 13.5px var(--ar);color:#ffffffb3}
+.meta span{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+.meta span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--or)}
+.cue{position:absolute;left:50%;bottom:18px;translate:-50% 0;z-index:4;font:600 10px var(--hd);letter-spacing:.5em;color:#ffffffaa;text-align:center;padding-inline-start:.5em}
 .cue::after{content:"";display:block;width:1px;height:34px;margin:8px auto 0;background:linear-gradient(#fff,transparent);animation:cue 1.8s ease-in-out infinite}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(max-width:900px){
- .side{width:auto;inset-inline:20px;translate:none}
- .side.r{top:86px;text-align:center}.side.r .row,.side.l{display:none}
- .side.r p{margin-bottom:0}
- .arch{width:min(58vw,300px);height:52vh}.me{height:46vh}
- .side.r h1{margin:.2em 0}
+.ico{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #f0983d88;color:var(--or);display:grid;place-items:center}
+.ico svg{width:17px;height:17px}
+@media(max-width:900px){.meta{display:none}}
+@media(max-width:700px){
+ .shade{background:linear-gradient(180deg,#0b0a2e99 0%,#0b0a2e00 22%,#0b0a2e26 45%,#0b0a2ef7 82%)}
+ .hc{inset-inline:20px;width:auto;bottom:84px;text-align:center}
+ .hc .k{justify-content:center}.hc .k::before{display:none}
+ .hc h1{font-size:clamp(50px,15vw,72px)}
+ .hc .en{text-align:center;letter-spacing:.24em}
+ .hc p{margin:14px auto 24px}
+ .hacts{flex-direction:column;align-items:stretch}.hacts .btn{justify-content:center}
 }
 </style>
 <section class="hero" id="home">
- <div class="pin">
-  <div class="sky"></div><div class="stars"></div>
-  <div class="side r" id="sR">
+ <div class="hb" id="hb">
+  <img class="pv" src="media/hero-loop-poster.webp" alt="" fetchpriority="high">
+  <video id="hv" src="media/hero-loop.mp4" poster="media/hero-loop-poster.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true" disablepictureinpicture></video>
+  <div class="shade"></div>
+  <i class="lb t"></i><i class="lb b"></i>
+  <div class="hc" id="hc">
     <div class="k">مخرج · مدير تصوير · فعاليات</div>
     <h1>رأفت حسين</h1>
+    <div class="en">RAAFAT HUSSEIN — DIRECTOR · CINEMATOGRAPHER · EVENTS</div>
     <p>أخرج الإعلان وأصوّره وأدير الحدث — من الفكرة لآخر لقطة، لعلامات عالمية ومحلية بكل العراق.</p>
-    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><div><b>خلف الكاميرا من 2014</b><small>إخراج · تصوير · إنتاج</small></div></div>
-    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>بغداد — العراق</b><small>فعاليات بكل المحافظات</small></div></div>
+    <div class="hacts"><button class="btn bo" id="playMain">شاهد فيديو الحدث <span class="arw">▶</span></button><a class="btn gl" href="#work">شوف الأعمال <span class="arw">←</span></a></div>
   </div>
-  <div class="side l" id="sL">
-    <div class="k">Director · Cinematographer · Events</div>
-    <h1>Raafat <b>Hussein</b></h1>
-    <p>From the first idea — to the final frame</p>
-    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Behind the Camera</b><small>SINCE 2014</small></div></div>
-    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><div><b>Global &amp; Local Brands</b><small>SAMSUNG · PEPSI · EARTHLINK</small></div></div>
-  </div>
-  <div class="arch" id="arch"><img class="pv" src="media/hero-loop-poster.webp" alt="" fetchpriority="high"><video id="hv" src="media/hero-loop.mp4" poster="media/hero-loop-poster.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true" disablepictureinpicture></video></div>
-  <img class="me" id="me" src="media/hero-cut.webp" alt="رأفت حسين" draggable="false" width="1150" height="2259">
-  <div class="slog" id="slog">
-    <h2>من الفكرة… لآخر لقطة</h2>
-    <p>DIRECTING · CINEMATOGRAPHY · EVENTS</p>
-    <button class="btn bo" id="playMain">شاهد فيديو الحدث <span class="arw">▶</span></button>
-  </div>
-  <div class="bar" id="bar">
-    <div class="pill"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>بغداد، العراق</b><small>Baghdad · Iraq</small></div></div>
-    <div class="pill"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><div><b>منذ 2014</b><small>إخراج · تصوير · فعاليات</small></div></div>
-  </div>
+  <div class="meta" id="hmeta"><span>حفل إطلاق تطبيق مبادرة وطن</span><span>بغداد — العراق</span><span>خلف الكاميرا من 2014</span></div>
   <div class="cue" id="cue">SCROLL</div>
  </div>
 </section>
@@ -331,44 +309,60 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
   <div class="mq" id="logos"></div>
 </section>
 
-<!-- ===== CTA + CONTACT ===== -->
+<!-- ===== PROFILE + CONTACT ===== -->
 <style>
-.cta{padding:clamp(60px,7vw,100px) 0;background:var(--wall)}
-.panel{position:relative;overflow:hidden;border-radius:30px;padding:clamp(40px,6vw,80px) 24px;text-align:center;background:radial-gradient(70% 90% at 50% 0%,#4a3aa8,#2a1f6e 55%,#1c1450);border:1px solid #ffffff22;isolation:isolate}
-.panel::before,.panel::after{content:"";position:absolute;bottom:-30%;width:280px;height:420px;border:1.5px solid #ffffff14;border-radius:999px 999px 0 0;z-index:-1}
-.panel::before{left:-90px}.panel::after{right:-90px}
-.panel .k{font:600 12px var(--hd);letter-spacing:.3em;color:var(--or)}
-.panel h2{margin:.5em auto 0;max-width:20ch}
-.panel .lead{color:#ffffffb8;margin:14px auto 0;max-width:50ch}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:900px;margin:36px auto 0}
-.cc{padding:20px 12px;border-radius:18px;background:#ffffff12;border:1px solid #ffffff26;transition:.3s}
-.cc:hover{background:#ffffff1f;transform:translateY(-3px)}
-.cc b{display:block;font:600 10.5px var(--hd);letter-spacing:.3em;color:#ffffff99;margin-bottom:6px}
-.cc span{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font:600 15px var(--hd)}
+.cta{padding:clamp(70px,8vw,120px) 0;background:var(--wall)}
+.prof{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(30px,5vw,76px);align-items:center}
+.ph{position:relative;aspect-ratio:4/5.2;border-radius:999px 999px 28px 28px;overflow:hidden;background:radial-gradient(80% 60% at 50% 32%,#4a3aa8,#2a1f6e 58%,#1c1450);border:1px solid #ffffff24;isolation:isolate}
+.ph::before{content:"";position:absolute;inset:18px 18px 0;border:1.5px solid #ffffff1a;border-bottom:0;border-radius:999px 999px 0 0;z-index:-1}
+.ph img{position:absolute;left:50%;bottom:0;translate:-50% 0;height:93%;width:auto;max-width:none;filter:drop-shadow(0 24px 40px #0b0a2e99)}
+.ph::after{content:"";position:absolute;inset:auto 0 0;height:28%;background:linear-gradient(#1c145000,#1c1450f2)}
+.pi .eb{margin-bottom:14px}
+.idc{margin:28px 0 0;padding:20px 0;border-block:1px solid #ffffff1f}
+.idc .nm{display:block;font:700 clamp(30px,3.2vw,42px)/1.2 var(--ar)}
+.idc .ro{display:block;color:var(--or);font:600 15.5px var(--ar);margin-top:6px}
+.idc .enm{display:block;direction:ltr;text-align:right;font:500 11.5px/1.8 var(--hd);letter-spacing:.3em;color:#ffffff8c;margin-top:6px}
+.cta .lead{color:#ffffffb8;margin:18px 0 0}
+.rows{margin-top:16px}
+.row{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #ffffff1a}
+.row b{display:block;font-weight:600;font-size:15.5px}.row small{color:#ffffff90;font-size:12.5px;letter-spacing:.06em}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0 0}
+.cc{padding:16px 16px;border-radius:16px;background:#ffffff10;border:1px solid #ffffff24;transition:background .3s,border-color .3s,translate .3s}
+.cc:hover{background:#ffffff1c;border-color:#f0983d88;translate:0 -3px}
+.cc b{display:block;font:600 10.5px var(--hd);letter-spacing:.3em;color:#ffffff8c;margin-bottom:4px}
+.cc span{display:block;direction:ltr;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 15px var(--hd)}
 .cc:first-child span{color:var(--or)}
-.panel .bo{margin-top:34px}
-@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:440px){.cards{grid-template-columns:1fr}}
+.cta .bo{margin-top:26px}
 footer{background:var(--wall);border-top:1px solid #ffffff14;padding:50px 0 26px;color:#ffffffb0;font-size:14.5px}
 .fg{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:30px}
 .fg h4{margin:0 0 14px;font:600 11px var(--hd);letter-spacing:.3em;color:#ffffff80}
 .fg a{display:block;padding:3px 0}.fg a:hover{color:var(--or)}
 .fl{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid #ffffff14;font-size:13px}
 .ltr{direction:ltr;unicode-bidi:isolate}
+@media(max-width:900px){.prof{grid-template-columns:1fr}.ph{width:min(100%,380px);margin:0 auto}.pi{text-align:center}.pi .eb{justify-content:center}.idc .enm{text-align:center}.cc span{text-align:center}.row{text-align:start}}
 @media(max-width:800px){.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}}
 </style>
 <section class="cta" id="contact"><div class="wrap">
- <div class="panel rv">
-  <div class="k">LET'S WORK TOGETHER · خلّينا نشتغل سوا</div>
-  <h2 class="sp">عندك فعالية أو إعلان؟ <b>خلّينا نسوّيه سوا</b></h2>
-  <p class="lead">احجي وياي عن الفكرة، وأرجعلك بتصوّر أولي وميزانية تقديرية.</p>
-  <div class="cards">
+ <div class="prof">
+  <div class="ph rv"><img src="media/hero-cut.webp" alt="رأفت حسين" loading="lazy" decoding="async" draggable="false" width="1150" height="2259"></div>
+  <div class="pi">
+   <div class="eb ar">خلّينا نشتغل سوا</div>
+   <h2 class="sp">عندك إعلان أو فعالية؟ <b>خلّينا نسوّيه سوا</b></h2>
+   <div class="idc rv"><b class="nm">رأفت حسين</b><span class="ro">مخرج · مدير تصوير · فعاليات</span><span class="enm">RAAFAT HUSSEIN — DIRECTOR · CINEMATOGRAPHER · EVENTS</span></div>
+   <p class="lead rv">احجي وياي عن الفكرة، وأرجعلك بتصوّر أولي وميزانية تقديرية.</p>
+   <div class="rows rv">
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><div><b>خلف الكاميرا من 2014</b><small>إخراج · تصوير · إنتاج</small></div></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>بغداد — العراق</b><small>فعاليات بكل المحافظات</small></div></div>
+   </div>
+   <div class="cards">
     <a class="cc" href="tel:+9647714247828"><b>PHONE</b><span>0771 424 7828</span></a>
     <a class="cc" href="https://wa.me/9647714247828"><b>WHATSAPP</b><span>0771 424 7828</span></a>
     <a class="cc" href="mailto:raafat.h.faris@gmail.com"><b>EMAIL</b><span>raafat.h.faris@gmail.com</span></a>
     <a class="cc" href="https://instagram.com/raafat.24"><b>INSTAGRAM</b><span>@raafat.24</span></a>
+   </div>
+   <a class="btn bo" href="https://wa.me/9647714247828">احجي وياي هسة <span class="arw">↗</span></a>
   </div>
-  <a class="btn bo" href="https://wa.me/9647714247828">احجي وياي هسة <span class="arw">↗</span></a>
  </div>
 </div></section>
 <footer><div class="wrap">
@@ -478,6 +472,7 @@ const disc=$('#disc');
 const renderD=()=>{disc.innerHTML=D.map(d=>`<button role="tab" aria-selected="${d[0]===dcur}" data-d="${d[0]}"><b>${d[1]}</b><span>${d[2]}</span></button>`).join('');
  $('#proj').hidden=dcur!=='events';cats=CATS[dcur];if(!cats.includes(cur)){cur=cats[0];lim=9}renderF();renderG()};
 disc.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dcur=b.dataset.d;renderD()});
+{const v=$('#hv');if(v&&'IntersectionObserver'in window)new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()}).observe($('#hb'))}
 $('#playMain').onclick=()=>{dcur='events';cur='فيديو';lim=9;renderD();open(0)};
 $$('[data-go]').forEach(a=>a.addEventListener('click',()=>{dcur=a.dataset.go;renderD()}));
 renderD();
@@ -515,44 +510,36 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 
 /* ---------- الحركة ---------- */
 const hd=$('#hd');
-addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>40),{passive:true});
+addEventListener('scroll',()=>hd.classList.toggle('scd',scrollY>40),{passive:true});
 if(!motion){$('#intro').classList.add('done');$$('#stats b').forEach(b=>b.textContent=b.dataset.n+(b.dataset.s||''))}
 else{
  gsap.registerPlugin(ScrollTrigger);
  ScrollTrigger.config({ignoreMobileResize:true});
  if(window.Lenis){lenis=new Lenis({lerp:.085,wheelMultiplier:.9,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
 
- /* 1) الاسم يكتب نفسه ثم يصعد */
+ /* 1) الفيديو ظاهر من أول ثانية، والاسم يكتب نفسه فوقه */
  const intro=$('#intro');lenis&&lenis.stop();scrollTo(0,0);
- gsap.set(['#sR > *','#sL > *'],{y:30,opacity:0});gsap.set('#arch',{yPercent:45,opacity:0});gsap.set('#me',{yPercent:25,opacity:0});gsap.set('#hd',{yPercent:-120});
+ gsap.set('#hc > *',{y:40,opacity:0});gsap.set(['#hmeta','#cue'],{opacity:0});gsap.set(['#hv','#hb .pv'],{scale:1.14});gsap.set('.lb',{height:'11vh'});gsap.set('#hd',{yPercent:-120});
  const startIntro=()=>{if(startIntro.d)return;startIntro.d=1;
   gsap.timeline({onComplete:()=>{intro.classList.add('done');lenis&&lenis.start()}})
   .to('#intro text',{strokeDashoffset:0,duration:2,ease:'power2.inOut'})
   .to('#intro text',{fillOpacity:1,strokeOpacity:0,duration:.7},'-=.45')
   .to('#intro .en',{opacity:1,letterSpacing:'.45em',duration:.7},'-=.5')
-  .to(['#intro svg','#intro .en'],{y:-60,opacity:0,duration:.6,ease:'power2.in'},'+=.35')
-  .to(intro,{yPercent:-100,duration:1,ease:'expo.inOut'},'-=.25')
-  .to('#hd',{yPercent:0,duration:.9,ease:'expo.out'},'-=.35')
-  .to('#arch',{yPercent:0,opacity:1,duration:1.4,ease:'expo.out'},'<')
-  .to('#me',{yPercent:0,opacity:1,duration:1.3,ease:'expo.out'},'<.15')
-  .to(['#sR > *','#sL > *'],{y:0,opacity:1,stagger:.06,duration:.9,ease:'power3.out'},'<.1')};
+  .to(['#intro svg','#intro .en'],{y:-40,opacity:0,duration:.6,ease:'power2.in'},'+=.35')
+  .to(intro,{opacity:0,duration:1.1,ease:'power2.inOut'},'-=.15')
+  .to(['#hv','#hb .pv'],{scale:1,duration:2.6,ease:'expo.out'},'<')
+  .to('.lb',{height:0,duration:1.5,ease:'expo.inOut'},'<.1')
+  .to('#hd',{yPercent:0,duration:.9,ease:'expo.out'},'<.5')
+  .to('#hc > *',{y:0,opacity:1,stagger:.08,duration:1,ease:'power3.out'},'<.05')
+  .to(['#hmeta','#cue'],{opacity:1,duration:.8},'<.4')};
  (document.fonts?document.fonts.ready:Promise.resolve()).then(startIntro);setTimeout(startIntro,2500);
 
- /* 2) النافذة تنفتح على الحدث مع السكرول */
- const arch=$('#arch'),dim=document.createElement('div');dim.style.cssText='position:absolute;inset:0;background:radial-gradient(80% 70% at 50% 50%,#0b0a2e66,#0b0a2ecc);opacity:0;z-index:1';arch.appendChild(dim);
- gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom bottom',scrub:1,
-   onUpdate:s=>{const on=s.progress>.7;$('#slog').style.pointerEvents=on?'auto':'none';$('#bar').style.pointerEvents=on?'auto':'none'}}})
-  .to('#arch',{width:'100vw',height:'100vh',borderRadius:0,boxShadow:'0 0 0 0 #0000',ease:'power2.inOut',duration:1},0)
-  .to('#arch',{'--sh':0,duration:.5},0)
-  .to('#sR',{x:90,opacity:0,duration:.45,ease:'power1.in'},0)
-  .to('#sL',{x:-90,opacity:0,duration:.45,ease:'power1.in'},0)
-  .to('#me',{scale:1.3,yPercent:18,opacity:0,duration:.6,ease:'power1.in'},0)
-  .to('#cue',{opacity:0,duration:.15},0)
-  .to(dim,{opacity:1,duration:.4},.6)
-  .to('#slog',{opacity:1,duration:.3},.78)
-  .from('#slog h2,#slog p,#slog .btn',{y:50,opacity:0,stagger:.06,duration:.35},.78)
-  .to('#bar',{opacity:1,duration:.3},.9)
-  .to({},{duration:.35});
+ /* 2) مع السكرول: الفيديو يصير بلوك بزوايا دائرية والنص يطلع للأعلى */
+ gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})
+  .to('#hb',{clipPath:'inset(0 3vw 0 3vw round 28px)',ease:'none'},0)
+  .to('#hv',{yPercent:10,ease:'none'},0)
+  .to('#hc',{y:-90,opacity:0,ease:'none',duration:.6},0)
+  .to(['#hmeta','#cue'],{opacity:0,ease:'none',duration:.3},0);
 
  /* 3) العناوين تطلع كلمة كلمة */
  const mk=w=>{const o=document.createElement('span');o.className='wd';const i=document.createElement('span');i.textContent=w;o.appendChild(i);return o};
